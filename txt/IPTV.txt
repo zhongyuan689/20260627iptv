@@ -2411,208 +2411,208 @@ Smart知識台,https://tv.iill.top/litv/litv-longturn19
 台灣戲劇台,https://tv.iill.top/litv/litv-longturn22
 寰宇財經台,https://tv.iill.top/litv/litv-longturn23
 YouTube「台湾新聞」,#genre#
-公視新聞,https://127.0.0.1:8080/youtube/quwqlazU-c8.m3u8?t=1798842838&key=774b41ee19edd6ec9c83e63e541d18a9
-鏡新聞,https://127.0.0.1:8080/youtube/5n0y6b0Q25o.m3u8?t=1798842838&key=5836c8a8879192bde6e279594a7e4084
-華視新聞,https://127.0.0.1:8080/youtube/wM0g8EoUZ_E.m3u8?t=1798842838&key=a826358e4b20ccea2ebbcff955f64ba7
-中視新聞,https://127.0.0.1:8080/youtube/TCnaIE_SAtM.m3u8?t=1798842838&key=44eeb9b6c733e2e0857f36efcdb85251
-中天新聞,https://127.0.0.1:8080/youtube/oIgbl7t0S_w.m3u8?t=1798842838&key=be852c54c7f2d6fded110f5278d8a814
-中天新聞2台,https://127.0.0.1:8080/youtube/WPfPjbOLNfE.m3u8?t=1798842838&key=251f6b3ed327bb25c059ea2fbaae9859
-民視新聞,https://127.0.0.1:8080/youtube/ylYJSBUgaMA.m3u8?t=1798842838&key=79a3f5844b3116afdc250846da8da293
-三立新聞,https://127.0.0.1:8080/youtube/oZdzzvxTfUY.m3u8?t=1798842838&key=99ddfe81fa793ed3f30814147f9ebd3c
-三立新聞2台,https://127.0.0.1:8080/youtube/CKjSm5ZeehE.m3u8?t=1798842838&key=7022eae2cdf919ffc2018a4d5f0bf35e
-三立12小時新聞,https://127.0.0.1:8080/youtube/MzyekdjkblA.m3u8?t=1798842838&key=0a51bf3e775b99e03f2e9c2e9aa6ed52
-東森新聞,https://127.0.0.1:8080/youtube/LuQ4S-i5zoE.m3u8?t=1798842838&key=7ab4fbf60d0d0296b792c7e4aca70dcb
-TVBS 55,https://127.0.0.1:8080/youtube/m_dhMSvUCIc.m3u8?t=1798842838&key=4e35bd4d670cb9b7fa2eb7fcfa64a624
-寰宇新聞,https://127.0.0.1:8080/youtube/6IquAgfvYmc.m3u8?t=1798842838&key=6c3275b8b63de22c6ba56bb1ef6e58aa
-寰宇新聞台灣台,https://127.0.0.1:8080/youtube/w87VGpgd90U.m3u8?t=1798842838&key=19ed05a83e29a7305534f7090b5f64c8
-台視新聞,https://127.0.0.1:8080/youtube/xL0ch83RAK8.m3u8?t=1798842838&key=6ba75276baf911113320122eede84bf0
+公視新聞,https://127.0.0.1:8080/youtube/quwqlazU-c8.m3u8?t=1798859245&key=9f8b76b306f29f950ceddfac95e854ff
+鏡新聞,https://127.0.0.1:8080/youtube/5n0y6b0Q25o.m3u8?t=1798859245&key=f799fd96b62b34f982c205f54feddac0
+華視新聞,https://127.0.0.1:8080/youtube/wM0g8EoUZ_E.m3u8?t=1798859245&key=1533eac739344642dc7011a56b98ec26
+中視新聞,https://127.0.0.1:8080/youtube/TCnaIE_SAtM.m3u8?t=1798859245&key=b2c2c95bc4425809a413ff0599532d62
+中天新聞,https://127.0.0.1:8080/youtube/oIgbl7t0S_w.m3u8?t=1798859245&key=a922fd5ea24b468fd67c01e749e675ca
+中天新聞2台,https://127.0.0.1:8080/youtube/WPfPjbOLNfE.m3u8?t=1798859245&key=009c491daab1e51e2339a2bc8c3a3b10
+民視新聞,https://127.0.0.1:8080/youtube/ylYJSBUgaMA.m3u8?t=1798859245&key=cda42304d5291a657e948cd8b5f74dff
+三立新聞,https://127.0.0.1:8080/youtube/oZdzzvxTfUY.m3u8?t=1798859245&key=1bfa54b6f0f6cf2d37cd0f41c1fddbbc
+三立新聞2台,https://127.0.0.1:8080/youtube/CKjSm5ZeehE.m3u8?t=1798859245&key=bf4c69852b3992d92be6efed3074963a
+三立12小時新聞,https://127.0.0.1:8080/youtube/MzyekdjkblA.m3u8?t=1798859245&key=45b5f63623c2117777786e8b81ae0aac
+東森新聞,https://127.0.0.1:8080/youtube/LuQ4S-i5zoE.m3u8?t=1798859245&key=3c943bda2a53e828a29797f0364ffd45
+TVBS 55,https://127.0.0.1:8080/youtube/m_dhMSvUCIc.m3u8?t=1798859245&key=083acb9b4784cf2ac2216a67d2f5f0cb
+寰宇新聞,https://127.0.0.1:8080/youtube/6IquAgfvYmc.m3u8?t=1798859245&key=bdb01d1ca1e2763db9792e03cedac3b1
+寰宇新聞台灣台,https://127.0.0.1:8080/youtube/w87VGpgd90U.m3u8?t=1798859245&key=9e469f0dfec57788bb0d123f3d37180a
+台視新聞,https://127.0.0.1:8080/youtube/xL0ch83RAK8.m3u8?t=1798859245&key=cdeffb297dd46d12d6418b3801168b17
 YouTube「国际新聞」,#genre#
-公視 TaiwanPlus,https://127.0.0.1:8080/youtube/Smy2zVGK9x0.m3u8?t=1798842838&key=869c99d0faa1fd8d18831e957463a0f8
-NBC News,https://127.0.0.1:8080/youtube/svjXGa-_NBM.m3u8?t=1798842838&key=af5788ec57894231d8480fa49135bceb
-Bloomberg,https://127.0.0.1:8080/youtube/iyOq8DhaMYw.m3u8?t=1798842838&key=1fb493de7504548470c9bb9d1de8f904
-Fox News,https://127.0.0.1:8080/youtube/YDfiTGGPYCk.m3u8?t=1798842838&key=adeaa2b4fe7cada230bf4be18b6a5d74
-Sky News,https://127.0.0.1:8080/youtube/w9uJg68CV4g.m3u8?t=1798842838&key=b40f96f39c3eb24b2e919d35a30bcda9
-euronews,https://127.0.0.1:8080/youtube/pykpO5kQJ98.m3u8?t=1798842838&key=10431247a9bb0765e1b687011a02f051
-DW News 德國之聲,https://127.0.0.1:8080/youtube/6HodCcEW_oQ.m3u8?t=1798842838&key=063c1a4d7c0022192b7955f2e93a1283
-France 24,https://127.0.0.1:8080/youtube/tkDUSYHoKxE.m3u8?t=1798842838&key=5f5e00d1d2085fec3cc15f954f3f9ce0
-ABC News,https://127.0.0.1:8080/youtube/gN0PZCe-kwQ.m3u8?t=1798842838&key=35052637c871e9c8ba26937d32db54ba
-CNBC,https://127.0.0.1:8080/youtube/e3BCOSBPLTM.m3u8?t=1798842838&key=7e8c265baa71617c2089479d590be550
-ABC7,https://127.0.0.1:8080/youtube/d5YNEoTqMZ4.m3u8?t=1798842838&key=e4d9ff0f112dd61585cbdb3f0dce802f
-NHK WORLD JAPAN,https://127.0.0.1:8080/youtube/f0lYkdA-Gtw.m3u8?t=1798842838&key=c2217d426f8ff0f26171fabaa72bf51b
-全日本新聞網 ANN,https://127.0.0.1:8080/youtube/coYw-eVU0Ks.m3u8?t=1798842838&key=95b3d8673bd115234be0980d002c5f9e
-朝日電視網,https://127.0.0.1:8080/youtube/sTAqx_1Yrww.m3u8?t=1798842838&key=4d1bbf381c0bc34fdcbc9468a0fb9c25
-日本新聞網 TBS,https://127.0.0.1:8080/youtube/ohI356mwBp8.m3u8?t=1798842838&key=4287582739fb1533a3ecf004aece41e3
-半島電視台,https://127.0.0.1:8080/youtube/gCNeDWCI0vo.m3u8?t=1798842838&key=ca56db9f2ecb6f61b2e498eeb6811924
-新加坡 CNA,https://127.0.0.1:8080/youtube/XWq5kBlakcQ.m3u8?t=1798842838&key=9d9d8775a07a18a1836811998dfa2592
-阿里郞電視台,https://127.0.0.1:8080/youtube/CJVBX7KI5nU.m3u8?t=1798842838&key=42d31a1da9b0805b0450f325b67f0ada
-韓國 YTN,https://127.0.0.1:8080/youtube/FJfwehhzIhw.m3u8?t=1798842838&key=a00d38c5a65555242ee068d9b04abbd3
-韓國 KBS,https://127.0.0.1:8080/youtube/c7UvgHP90F8.m3u8?t=1798842838&key=3e5c3399c8897e2c10dc6104583cc439
+公視 TaiwanPlus,https://127.0.0.1:8080/youtube/Smy2zVGK9x0.m3u8?t=1798859245&key=469be3829b55c84e52a0e7c5d4f6e12d
+NBC News,https://127.0.0.1:8080/youtube/svjXGa-_NBM.m3u8?t=1798859245&key=ba8f03b80e4d73ff5638b6ca0fe17e4d
+Bloomberg,https://127.0.0.1:8080/youtube/iyOq8DhaMYw.m3u8?t=1798859245&key=129de2d2e063571039bbfd2b211f4460
+Fox News,https://127.0.0.1:8080/youtube/YDfiTGGPYCk.m3u8?t=1798859245&key=e07a5d98d30d431abf991c793b05e912
+Sky News,https://127.0.0.1:8080/youtube/w9uJg68CV4g.m3u8?t=1798859245&key=e2291ac3c105621dad451854f71e6478
+euronews,https://127.0.0.1:8080/youtube/pykpO5kQJ98.m3u8?t=1798859245&key=511136167a42929f99de972b8d2f3dd0
+DW News 德國之聲,https://127.0.0.1:8080/youtube/6HodCcEW_oQ.m3u8?t=1798859245&key=fccc35482991f5d2cdc6aee0c55a4c91
+France 24,https://127.0.0.1:8080/youtube/tkDUSYHoKxE.m3u8?t=1798859245&key=4ee1210f259f8e91df82100f6bf9976f
+ABC News,https://127.0.0.1:8080/youtube/gN0PZCe-kwQ.m3u8?t=1798859245&key=22c4ba0fdcd82982b3dbd1df564dbdcd
+CNBC,https://127.0.0.1:8080/youtube/e3BCOSBPLTM.m3u8?t=1798859245&key=cb511f7f8b120cb127f2067c19c39818
+ABC7,https://127.0.0.1:8080/youtube/d5YNEoTqMZ4.m3u8?t=1798859245&key=7c9e0f092d25b669651b65bcbebc99a7
+NHK WORLD JAPAN,https://127.0.0.1:8080/youtube/f0lYkdA-Gtw.m3u8?t=1798859245&key=024ff4fc64d08bb2aae50a31310cc585
+全日本新聞網 ANN,https://127.0.0.1:8080/youtube/coYw-eVU0Ks.m3u8?t=1798859245&key=a1323a5e75ad6f4c0a9f63cc70a6c04c
+朝日電視網,https://127.0.0.1:8080/youtube/sTAqx_1Yrww.m3u8?t=1798859245&key=6e608d9b7d5eece2a7714fe4ff68d879
+日本新聞網 TBS,https://127.0.0.1:8080/youtube/ohI356mwBp8.m3u8?t=1798859245&key=5fcf6476c6d2ffde5156f37fdca41dae
+半島電視台,https://127.0.0.1:8080/youtube/gCNeDWCI0vo.m3u8?t=1798859245&key=554f20f5c436bd08cb33c29e4658b8fb
+新加坡 CNA,https://127.0.0.1:8080/youtube/XWq5kBlakcQ.m3u8?t=1798859245&key=ab2107e355920266c06161998750978b
+阿里郞電視台,https://127.0.0.1:8080/youtube/CJVBX7KI5nU.m3u8?t=1798859245&key=30e7e84365e9d2b9e0f828b080543c75
+韓國 YTN,https://127.0.0.1:8080/youtube/FJfwehhzIhw.m3u8?t=1798859245&key=58bb816b164eed97f1c8acd74e5a85b2
+韓國 KBS,https://127.0.0.1:8080/youtube/c7UvgHP90F8.m3u8?t=1798859245&key=f3f5e22d08fe08b12fb9f1821a838379
 YouTube「台灣財經」,#genre#
-東森財經新聞,https://127.0.0.1:8080/youtube/WHEPzbFA3hw.m3u8?t=1798842838&key=ea9fe514fa931aa25702ca596bf0c71b
-東森財經股市,https://127.0.0.1:8080/youtube/LbS-xQ67fos.m3u8?t=1798842838&key=8095ca5b2cc330b9f9efdb7b798d6636
-三立 iNEWS,https://127.0.0.1:8080/youtube/CKjSm5ZeehE.m3u8?t=1798842838&key=7022eae2cdf919ffc2018a4d5f0bf35e
-寰宇財經台,https://127.0.0.1:8080/youtube/25SE1bbTv9.m3u8?t=1798842838&key=f725c16fba53bea65759ea6db24ab708
-非凡商業台,https://127.0.0.1:8080/youtube/JTAwlv6pzcQ.m3u8?t=1798842838&key=fb40fe34a80c8616fccf93926466a488
-全球財經台,https://127.0.0.1:8080/youtube/LUzqZHSIqWc.m3u8?t=1798842838&key=bbdc93023474dc68e426171731742470
-運通財經台,https://127.0.0.1:8080/youtube/7_DEvPyHImI.m3u8?t=1798842838&key=51b16a0cc413564e7b1ea614f3175684
-中廣新聞網,https://127.0.0.1:8080/youtube/DXCypeML3bQ.m3u8?t=1798842838&key=f195c84a7842f105c942bf5e7eea857b
+東森財經新聞,https://127.0.0.1:8080/youtube/WHEPzbFA3hw.m3u8?t=1798859245&key=18177b4de56118d5cb4aa5f04cf9447e
+東森財經股市,https://127.0.0.1:8080/youtube/LbS-xQ67fos.m3u8?t=1798859245&key=aafc762d332337ff3acdb69767883198
+三立 iNEWS,https://127.0.0.1:8080/youtube/CKjSm5ZeehE.m3u8?t=1798859245&key=bf4c69852b3992d92be6efed3074963a
+寰宇財經台,https://127.0.0.1:8080/youtube/25SE1bbTv9.m3u8?t=1798859245&key=ef96cd5dfdaa6b90ee07c804e34ffe5f
+非凡商業台,https://127.0.0.1:8080/youtube/JTAwlv6pzcQ.m3u8?t=1798859245&key=983176dfe8a8f13a28cb581e3aa0db62
+全球財經台,https://127.0.0.1:8080/youtube/LUzqZHSIqWc.m3u8?t=1798859245&key=cee04f10759e1d0374d8313dd0819de5
+運通財經台,https://127.0.0.1:8080/youtube/7_DEvPyHImI.m3u8?t=1798859245&key=58600361922d05878046ad17b18c3c08
+中廣新聞網,https://127.0.0.1:8080/youtube/DXCypeML3bQ.m3u8?t=1798859245&key=b1f9acad3b39bf6ccf3497fbe25baf98
 YouTube「台湾國會」,#genre#
-國會頻道1,https://127.0.0.1:8080/youtube/4HysYHJ6GkY.m3u8?t=1798842838&key=2f4e43806dc4c0598ccd2b5c11159263
-國會頻道2,https://127.0.0.1:8080/youtube/Lj8OWF6nzcg.m3u8?t=1798842838&key=a0c7f9e2a645a13424acf8d34f1c7711
-立法院會議,https://127.0.0.1:8080/youtube/tDg3bJFYLzI.m3u8?t=1798842838&key=de7ca1cb0fa10ec753208a8c6b42a60f
-朝野黨團協商,https://127.0.0.1:8080/youtube/yUx5lB4mhZk.m3u8?t=1798842838&key=6f3e296a3ef6ee9c834c128e514dabaf
-教育及文化委員會,https://127.0.0.1:8080/youtube/Qo9QwuCpV3s.m3u8?t=1798842838&key=c075f03b475de9700f073be85a12e6c9
-司法及法制委員會,https://127.0.0.1:8080/youtube/KUhidt89DVo.m3u8?t=1798842838&key=e6249b7aed028fa403cc0897fbd2c527
-交通委員會,https://127.0.0.1:8080/youtube/teud7KwyEPw.m3u8?t=1798842838&key=651a13a5627bc120b617559cceced5de
-財政委員會,https://127.0.0.1:8080/youtube/Cidl9JoRtGk.m3u8?t=1798842838&key=184cba8bbf864ae6bf00a17be2ed1cae
-經濟委員會,https://127.0.0.1:8080/youtube/xfikIGtkQeA.m3u8?t=1798842838&key=5b2ae1b59a1c71b3265c1bd7013382f4
-外交及國防委員會,https://127.0.0.1:8080/youtube/Af0TFVbxvAQ.m3u8?t=1798842838&key=792e05e2c923d089dd490f84d4a6f9fd
-內政委員會,https://127.0.0.1:8080/youtube/vGX0bMBVa4k.m3u8?t=1798842838&key=f3fa9eb6076521b1a31a041f91687fc8
-程序委員會,https://127.0.0.1:8080/youtube/IvAXtzx5cUI.m3u8?t=1798842838&key=83417e1006432616e887cb72243b8dfc
-紀律委員會,https://127.0.0.1:8080/youtube/KyHM5yvcLU4.m3u8?t=1798842838&key=4500152ee99c490cf064e01e2846d4bf
-修憲委員會,https://127.0.0.1:8080/youtube/1s_XWr7KzVE.m3u8?t=1798842838&key=a096a46bc3f2a16f4c7c43e7260f1085
-社會福利及衛生環境委員會,https://127.0.0.1:8080/youtube/DdUWlWZVOi8.m3u8?t=1798842838&key=169cc897aa064602a6ae1a7547496fd8
-經費稽核委員會,https://127.0.0.1:8080/youtube/nkejc54RyDU.m3u8?t=1798842838&key=12ae088b119c7b53d6221155c8472df2
+國會頻道1,https://127.0.0.1:8080/youtube/4HysYHJ6GkY.m3u8?t=1798859245&key=222df7ee501e2c2dedd1eeae733330db
+國會頻道2,https://127.0.0.1:8080/youtube/Lj8OWF6nzcg.m3u8?t=1798859245&key=955b2671ed56888be5b2997bfc7a01c9
+立法院會議,https://127.0.0.1:8080/youtube/tDg3bJFYLzI.m3u8?t=1798859245&key=fb3283b3ada249a07206227e710c739d
+朝野黨團協商,https://127.0.0.1:8080/youtube/yUx5lB4mhZk.m3u8?t=1798859245&key=47290e959a6d6b79229e5decf44ade4f
+教育及文化委員會,https://127.0.0.1:8080/youtube/Qo9QwuCpV3s.m3u8?t=1798859245&key=0ff13d640d05b4618155548434185605
+司法及法制委員會,https://127.0.0.1:8080/youtube/KUhidt89DVo.m3u8?t=1798859245&key=b7b678c87504a8e2c99c13a2ade390c9
+交通委員會,https://127.0.0.1:8080/youtube/teud7KwyEPw.m3u8?t=1798859245&key=74392d4c231ca8b8ef4f4c39f8e4c263
+財政委員會,https://127.0.0.1:8080/youtube/Cidl9JoRtGk.m3u8?t=1798859245&key=6b07a47616387fae397cefc4efaa3f57
+經濟委員會,https://127.0.0.1:8080/youtube/xfikIGtkQeA.m3u8?t=1798859245&key=44260aa8f31273e35ab0390dec196d03
+外交及國防委員會,https://127.0.0.1:8080/youtube/Af0TFVbxvAQ.m3u8?t=1798859245&key=24dfa4cde1229a56d60159215c35010a
+內政委員會,https://127.0.0.1:8080/youtube/vGX0bMBVa4k.m3u8?t=1798859245&key=0e7706edd47df0f65d57d47bd4fcebac
+程序委員會,https://127.0.0.1:8080/youtube/IvAXtzx5cUI.m3u8?t=1798859245&key=cf5b2ad7506854f310f0e8e9a3acb1b8
+紀律委員會,https://127.0.0.1:8080/youtube/KyHM5yvcLU4.m3u8?t=1798859245&key=c9abc91a0df899d97ccf9acf80c5be22
+修憲委員會,https://127.0.0.1:8080/youtube/1s_XWr7KzVE.m3u8?t=1798859245&key=752aeed1a6536811e229ed1c96c1ac28
+社會福利及衛生環境委員會,https://127.0.0.1:8080/youtube/DdUWlWZVOi8.m3u8?t=1798859245&key=1bb29bf0dabc53c2b8c81819fb0be153
+經費稽核委員會,https://127.0.0.1:8080/youtube/nkejc54RyDU.m3u8?t=1798859245&key=e70117fde7100e56612a12865af90be5
 YouTube「台灣政論」,#genre#
-94要客訴,https://127.0.0.1:8080/youtube/5jjcUKXP2Ac.m3u8?t=1798842838&key=a74be4f0ae08b6f0ad320e67a6673ef5
-新聞大白話,https://127.0.0.1:8080/youtube/Y491n5FecPE.m3u8?t=1798842838&key=7e615a3718b7135ffcdbc38018cb0b44
-前進新台灣,https://127.0.0.1:8080/youtube/GaQCo4f3Ujs?list=PLd5zGth6CDdWAZYkB6s0j844ywVVTPyFl.m3u8&t=1798842838&key=026ba395ba283a6d7b2ab6981a342f4c
-國民大會,https://127.0.0.1:8080/youtube/ccdrE3P4NIA.m3u8?t=1798842838&key=d3da868b12825da14d36d7544ddd261e
-新台灣加油,https://127.0.0.1:8080/youtube/zZUZZNRbHhU?list=PLd5zGth6CDdUAYUqJy3p5KY1ui79_Mtrt.m3u8&t=1798842838&key=82560633da61665bdbabe75090a12b74
-少康戰情室,https://127.0.0.1:8080/youtube/qa7cuB0ub_I.m3u8?t=1798842838&key=b20249448ab463471501fc67cf2ec3fc
+94要客訴,https://127.0.0.1:8080/youtube/5jjcUKXP2Ac.m3u8?t=1798859245&key=5a292763d72a0ff5bb293513d67c7e15
+新聞大白話,https://127.0.0.1:8080/youtube/Y491n5FecPE.m3u8?t=1798859245&key=0ef395bdf684e2e59614becde3a7a66d
+前進新台灣,https://127.0.0.1:8080/youtube/GaQCo4f3Ujs?list=PLd5zGth6CDdWAZYkB6s0j844ywVVTPyFl.m3u8&t=1798859245&key=9b581ed7bec9e4ebae3efb952a32c6fc
+國民大會,https://127.0.0.1:8080/youtube/ccdrE3P4NIA.m3u8?t=1798859245&key=9e1f0e51311d7e6fca58005db1e354be
+新台灣加油,https://127.0.0.1:8080/youtube/zZUZZNRbHhU?list=PLd5zGth6CDdUAYUqJy3p5KY1ui79_Mtrt.m3u8&t=1798859245&key=b7a07d725b3aa30b8f4d6173a27ceca8
+少康戰情室,https://127.0.0.1:8080/youtube/qa7cuB0ub_I.m3u8?t=1798859245&key=df1fee1a63a08c5b6659e9086c16b1cf
 YouTube「綜藝」,#genre#
-綜藝玩很大,https://127.0.0.1:8080/youtube/ryClunmbUaI.m3u8?t=1798842838&key=956acbd9306946e9643e73ce69b64966
-飢餓遊戲,https://127.0.0.1:8080/youtube/A98LJq71BZg.m3u8?t=1798842838&key=ebb99b8a16e1f89055e2fa2a95a3d2f5
-天才衝衝衝,https://127.0.0.1:8080/youtube/QUcOMgw4srY.m3u8?t=1798842838&key=83522cea5509b77c35188f76ccf0d493
-大熱門猜歌王4周年,https://127.0.0.1:8080/youtube/cpsP1wd-HgM.m3u8?t=1798842838&key=d845b753e751d1e172939510a0b54be8
-11點熱吵店,https://127.0.0.1:8080/youtube/nLi9sJV_SSU.m3u8?t=1798842838&key=b549eece8c334ccccb01fc2ce6adcb86
-住左邊住右邊,https://127.0.0.1:8080/youtube/_2IsSRh4FAA.m3u8?t=1798842838&key=d6516c696e6ea6645445c431b9af38b9
-萬秀豬王,https://127.0.0.1:8080/youtube/ADDSmXoPDY8.m3u8?t=1798842838&key=f3428d29b5669ff933cb8cfa05684e05
-我愛冰冰 Show,https://127.0.0.1:8080/youtube/zf1hVmrf5r8.m3u8?t=1798842838&key=a1a0856fd522fbeeb04f27ee2941b57a
-豬哥會社,https://127.0.0.1:8080/youtube/0aBJU1mFpsk.m3u8?t=1798842838&key=783c20fa07848997277beb6d3164a604
-中廣流行網,https://127.0.0.1:8080/youtube/TsiMLrOSY5U.m3u8?t=1798842838&key=71fcd4b3a794d320d4f20517d6dcc106
-公視,https://127.0.0.1:8080/youtube/C6gYqSHLRw4.m3u8?t=1798842838&key=37cbcc38b27d98d2072cb029dced8f54
-公視台語台,https://127.0.0.1:8080/youtube/6KlRR_DGhmI.m3u8?t=1798842838&key=f2715bc9ad241310caab3622b2534d01
+綜藝玩很大,https://127.0.0.1:8080/youtube/ryClunmbUaI.m3u8?t=1798859245&key=bd89889bea5d4f41d8fcae2a8e3e153d
+飢餓遊戲,https://127.0.0.1:8080/youtube/A98LJq71BZg.m3u8?t=1798859245&key=264debc6db780480ebe9a80373b035df
+天才衝衝衝,https://127.0.0.1:8080/youtube/QUcOMgw4srY.m3u8?t=1798859245&key=8cf1e7ff4c8abff2eacae91c64b94bab
+大熱門猜歌王4周年,https://127.0.0.1:8080/youtube/cpsP1wd-HgM.m3u8?t=1798859245&key=96471e39efbaedf0e318d1ccae1e1c67
+11點熱吵店,https://127.0.0.1:8080/youtube/nLi9sJV_SSU.m3u8?t=1798859245&key=fb222f8eb7250a3bc46ff291ad47595d
+住左邊住右邊,https://127.0.0.1:8080/youtube/_2IsSRh4FAA.m3u8?t=1798859245&key=63478715ab5545cd6ec21fe17ec4c1e0
+萬秀豬王,https://127.0.0.1:8080/youtube/ADDSmXoPDY8.m3u8?t=1798859245&key=223aec888fc87c5783b32a55512f5673
+我愛冰冰 Show,https://127.0.0.1:8080/youtube/zf1hVmrf5r8.m3u8?t=1798859245&key=1c18db0e32a51fc11ac9fd1fdec06ba5
+豬哥會社,https://127.0.0.1:8080/youtube/0aBJU1mFpsk.m3u8?t=1798859245&key=d6222f348f12ad178a3d1d92072abea0
+中廣流行網,https://127.0.0.1:8080/youtube/TsiMLrOSY5U.m3u8?t=1798859245&key=6483df6104d52be0fada10432f900cad
+公視,https://127.0.0.1:8080/youtube/C6gYqSHLRw4.m3u8?t=1798859245&key=68bd06b5227a1432030484302cbc91d7
+公視台語台,https://127.0.0.1:8080/youtube/6KlRR_DGhmI.m3u8?t=1798859245&key=fd918a65be01e1e2872def555a29c72f
 YouTube「電影」,#genre#
-GATV 電影台,https://127.0.0.1:8080/youtube/XDrGAVTkJfM.m3u8?t=1798842838&key=4568de74ab6b5bc20b799cdc2c41fe9b
+GATV 電影台,https://127.0.0.1:8080/youtube/XDrGAVTkJfM.m3u8?t=1798859245&key=6e87b8daaf495f95c3bbcd937abd69dd
 YouTube「電視劇」,#genre#
-花樣少年少女,https://127.0.0.1:8080/youtube/meLyfePctVQ.m3u8?t=1798842838&key=ea7ac7ee4e425a2246901dce0d0b6b45
-終極系列,https://127.0.0.1:8080/youtube/Rqgc4mM5A3Y.m3u8?t=1798842838&key=3c5bc0e8ebec04d2b2fd18ec1f735cda
-新兵日記 特戰英雄HD,https://127.0.0.1:8080/youtube/hbm8Uov-YOE.m3u8?t=1798842838&key=99f737f69e76690fa1aa4d010313fd9e
-藍色水玲瓏,https://127.0.0.1:8080/youtube/298QROP4xe0.m3u8?t=1798842838&key=4f786b33630d3c0e32003b5538385fd1
-水雲間,https://127.0.0.1:8080/youtube/P_joZpoB444.m3u8?t=1798842838&key=89e49d0ab1f04cd26ce0094d658fba6f
-梅花烙,https://127.0.0.1:8080/youtube/jkF7cseHZ5s.m3u8?t=1798842838&key=49189c8dc26814b35e526f1d6abeecca
-華視戲劇頻道,https://127.0.0.1:8080/youtube/5_NHwTULasE.m3u8?t=1798842838&key=91e1044fec13eea6d72457b403f5308a
-神機妙算劉伯溫,https://127.0.0.1:8080/youtube/9GZNsvhmPXo.m3u8?t=1798842838&key=480d78365ff045ccefc72e885273fb34
-瑯琊榜,https://127.0.0.1:8080/youtube/u1uU2AzsD0k.m3u8?t=1798842838&key=562c11aa5db9fdf0380cd514982c7f25
-知否知否應是綠肥紅瘦,https://127.0.0.1:8080/youtube/hcxLMIfxi0A.m3u8?t=1798842838&key=1b12087a417313bfa5aad0d663601c0d
-三國2010,https://127.0.0.1:8080/youtube/Ta_6UmVunh4.m3u8?t=1798842838&key=f756d9cebd9b25a070d22809d476cfbc
-神鵰俠侶2014,https://127.0.0.1:8080/youtube/Vu_eDZF3PXU.m3u8?t=1798842838&key=b0fc7026a7a98e9b7d027798bdefd83b
-去有風的地方,https://127.0.0.1:8080/youtube/be6L9zpVqw4.m3u8?t=1798842838&key=eb6f1e6ba6b57aaf723098778e976591
-我和我們在一起,https://127.0.0.1:8080/youtube/FdoVTSTSMho.m3u8?t=1798842838&key=e9c9d5e406439ec8e56bbe8b4065dc42
+花樣少年少女,https://127.0.0.1:8080/youtube/meLyfePctVQ.m3u8?t=1798859245&key=eb9ad71b078c3ab67ca08e2ddb2c512d
+終極系列,https://127.0.0.1:8080/youtube/Rqgc4mM5A3Y.m3u8?t=1798859245&key=3644d39a7334d83645fc1073db7c22d4
+新兵日記 特戰英雄HD,https://127.0.0.1:8080/youtube/hbm8Uov-YOE.m3u8?t=1798859245&key=194de2a50bcf7c5a05a6569033e8f610
+藍色水玲瓏,https://127.0.0.1:8080/youtube/298QROP4xe0.m3u8?t=1798859245&key=4d7316f3cc8cdeda9d3f4b6eff5d4fdc
+水雲間,https://127.0.0.1:8080/youtube/P_joZpoB444.m3u8?t=1798859245&key=c725ff213401c1bc59703add158bebe2
+梅花烙,https://127.0.0.1:8080/youtube/jkF7cseHZ5s.m3u8?t=1798859245&key=bcdf069a870c6d793be4b7e71e55b318
+華視戲劇頻道,https://127.0.0.1:8080/youtube/5_NHwTULasE.m3u8?t=1798859245&key=bae75fa5e9a67490176b12037eb50fcd
+神機妙算劉伯溫,https://127.0.0.1:8080/youtube/9GZNsvhmPXo.m3u8?t=1798859245&key=740db18f9e7d7abf0d97b387667fee56
+瑯琊榜,https://127.0.0.1:8080/youtube/u1uU2AzsD0k.m3u8?t=1798859245&key=4c58bdb9e3d07e2a1f189850d0d6cec0
+知否知否應是綠肥紅瘦,https://127.0.0.1:8080/youtube/hcxLMIfxi0A.m3u8?t=1798859245&key=b96a702b84988fecd9b1f8c5623c56f5
+三國2010,https://127.0.0.1:8080/youtube/Ta_6UmVunh4.m3u8?t=1798859245&key=ab5de0105fa541618793815ffc60de0c
+神鵰俠侶2014,https://127.0.0.1:8080/youtube/Vu_eDZF3PXU.m3u8?t=1798859245&key=2f9103a01174c951eb8aa7cebb07f93d
+去有風的地方,https://127.0.0.1:8080/youtube/be6L9zpVqw4.m3u8?t=1798859245&key=5b183a267ed50202a6ac7ee48af6e28c
+我和我們在一起,https://127.0.0.1:8080/youtube/FdoVTSTSMho.m3u8?t=1798859245&key=284bb26ca7a128fad868a5e8ab39f927
 YouTube「美食」,#genre#
-非凡大探索 台北美食,https://127.0.0.1:8080/youtube/PTJSLPpUwgw.m3u8?t=1798842838&key=892cf1f85806be4aff396628552e02d6
-非凡大探索 台中美食,https://127.0.0.1:8080/youtube/Im3P69GqV90.m3u8?t=1798842838&key=c9da11d4bc232b7477b0af0145890b48
-非凡大探索 高雄美食,https://127.0.0.1:8080/youtube/ZN2naHsV94M.m3u8?t=1798842838&key=5436b7d9bf30bcb593e8b9462d7f4ebd
-亞洲美食頻道,https://127.0.0.1:8080/youtube/nUzOmgx3RvM.m3u8?t=1798842838&key=4682d2535b4f34670937d5f6a9b14b3b
+非凡大探索 台北美食,https://127.0.0.1:8080/youtube/PTJSLPpUwgw.m3u8?t=1798859245&key=519fac1442c431190c9576c1111f8c60
+非凡大探索 台中美食,https://127.0.0.1:8080/youtube/Im3P69GqV90.m3u8?t=1798859245&key=3cbf576de511036fa7d41ab73f47adff
+非凡大探索 高雄美食,https://127.0.0.1:8080/youtube/ZN2naHsV94M.m3u8?t=1798859245&key=17dd1795c3c2c651855de04eea06210b
+亞洲美食頻道,https://127.0.0.1:8080/youtube/nUzOmgx3RvM.m3u8?t=1798859245&key=c01f6fd3925bed0f444504f39bae7ebf
 YouTube「旅遊/文化」,#genre#
-MIT 台灣誌,https://127.0.0.1:8080/youtube/zt9tSbiw4sg.m3u8?t=1798842838&key=103d684f52ff0692b450ba67ebd9bb13
-大陸尋奇,https://127.0.0.1:8080/youtube/UtOw97Ba8hE.m3u8?t=1798842838&key=f37a73cc4bbb5690166d17f9998a4724
-台灣啟示錄,https://127.0.0.1:8080/youtube/4Eu20-JSWqQ.m3u8?t=1798842838&key=eb7359b4583073d03d1354fc87c121a8
+MIT 台灣誌,https://127.0.0.1:8080/youtube/zt9tSbiw4sg.m3u8?t=1798859245&key=acd71f658a0f8b9b75dab47354d1ad85
+大陸尋奇,https://127.0.0.1:8080/youtube/UtOw97Ba8hE.m3u8?t=1798859245&key=99c852ca4204ab7508e5cff97457e650
+台灣啟示錄,https://127.0.0.1:8080/youtube/4Eu20-JSWqQ.m3u8?t=1798859245&key=29071963ec81ca44f4fe19e85625f283
 YouTube「兒童」,#genre#
-MOMO 親子台,https://127.0.0.1:8080/youtube/R3PZkCUJSbQ.m3u8?t=1798842838&key=89f669dead86c59dd9176ffa6dc873a5
-YOYO TV,https://127.0.0.1:8080/youtube/YOOQXWYym5g.m3u8?t=1798842838&key=6a19e6f0587a15cec06ae693a4eeb45a
-小豬佩奇,https://127.0.0.1:8080/youtube/nehQ7AMCBhI.m3u8?t=1798842838&key=dbe61bd7c5c0c65c588fb3739ea3ab17
-我們這一家,https://127.0.0.1:8080/youtube/WHednLn-HjA.m3u8?t=1798842838&key=20affe03a7e027d2e04e4a836b476f0e
-蠟筆小新TV版,https://127.0.0.1:8080/youtube/T0J79UaCTAs.m3u8?t=1798842838&key=3c9c744a678d8f02baa7b2e944523b47
-新哆啦A夢,https://127.0.0.1:8080/youtube/dgAEF2ppKg8.m3u8?t=1798842838&key=cf52af47e77ff72270bd3cf2aac60f66
-中華一番,https://127.0.0.1:8080/youtube/JemHjZa_VEU.m3u8?t=1798842838&key=26bda2c673fc74807b01c5d787fcb111
-JOJO的奇妙冒險,https://127.0.0.1:8080/youtube/pMR3iehJMjk.m3u8?t=1798842838&key=31c174f74f6ae9721722cc1fbf04f022
-湯姆貓,https://127.0.0.1:8080/youtube/tKz1JGQP_zw.m3u8?t=1798842838&key=57076bc0c76490a5c6bc85389148618a
+MOMO 親子台,https://127.0.0.1:8080/youtube/R3PZkCUJSbQ.m3u8?t=1798859245&key=898b3be4d7dfb6f2585f702bc983ec37
+YOYO TV,https://127.0.0.1:8080/youtube/YOOQXWYym5g.m3u8?t=1798859245&key=7ac3274322a46fad316649067939ceb0
+小豬佩奇,https://127.0.0.1:8080/youtube/nehQ7AMCBhI.m3u8?t=1798859245&key=96b571c075f29663e9bd022b2d173f09
+我們這一家,https://127.0.0.1:8080/youtube/WHednLn-HjA.m3u8?t=1798859245&key=d09ac401afcd8db1a38ba4dce4a12dd0
+蠟筆小新TV版,https://127.0.0.1:8080/youtube/T0J79UaCTAs.m3u8?t=1798859245&key=6640b8ea7fbe93883de133b46a34a856
+新哆啦A夢,https://127.0.0.1:8080/youtube/dgAEF2ppKg8.m3u8?t=1798859245&key=b018f8bd04d5cdc6e7daa21f34de34cc
+中華一番,https://127.0.0.1:8080/youtube/JemHjZa_VEU.m3u8?t=1798859245&key=05e4ed64777b4088e95bf443e81f3955
+JOJO的奇妙冒險,https://127.0.0.1:8080/youtube/pMR3iehJMjk.m3u8?t=1798859245&key=1db1ad7797cad6c903e30afdbaddbfa1
+湯姆貓,https://127.0.0.1:8080/youtube/tKz1JGQP_zw.m3u8?t=1798859245&key=8f6c07f4dd7a3451efda28656813e113
 YouTube「音樂」,#genre#
-KKBOX華語單曲,https://127.0.0.1:8080/youtube/WXM7k3ZcUdc.m3u8?t=1798842838&key=ea2ca7af6197ba5f7d52a89562d4feaf
-80首必听经典老歌,https://127.0.0.1:8080/youtube/geXFAGgTxWI.m3u8?t=1798842838&key=28074aee5fbc2e7c7a75eabbd3ecd8cc
-经典老歌500首大全,https://127.0.0.1:8080/youtube/1MHH2_NmzFs.m3u8?t=1798842838&key=6d9366bc135431660fe9193a4d3935ce
-粵語流行音樂合集,https://127.0.0.1:8080/youtube/CFCynOQWX0Q.m3u8?t=1798842838&key=2fa3b2102b87ccd7b65afdc4f5f7a772
-2025夜店混音,https://127.0.0.1:8080/youtube/aQT8mUr445I.m3u8?t=1798842838&key=04d4b2d12d21c919d15e8926aa8afa60
+KKBOX華語單曲,https://127.0.0.1:8080/youtube/WXM7k3ZcUdc.m3u8?t=1798859245&key=71b56cab63ca9b47c861fd3f7a79f10c
+80首必听经典老歌,https://127.0.0.1:8080/youtube/geXFAGgTxWI.m3u8?t=1798859245&key=3eae315c7134d558b17a1c08ba6796bb
+经典老歌500首大全,https://127.0.0.1:8080/youtube/1MHH2_NmzFs.m3u8?t=1798859245&key=4fbabcb1f43028aa78aaad2b0cdb527b
+粵語流行音樂合集,https://127.0.0.1:8080/youtube/CFCynOQWX0Q.m3u8?t=1798859245&key=a036e0f4a1c4ac004dfa7139c604b08e
+2025夜店混音,https://127.0.0.1:8080/youtube/aQT8mUr445I.m3u8?t=1798859245&key=27c4864696697b36cff7ddd80ef9d688
 YouTube「體育」,#genre#
-HOP Sports,https://127.0.0.1:8080/youtube/JaGd4Yy_xjA.m3u8?t=1798842838&key=248c59c6a96d358a1671a4f2c5d202dc
+HOP Sports,https://127.0.0.1:8080/youtube/JaGd4Yy_xjA.m3u8?t=1798859245&key=77eb0964303c33252cdf7bad7f06b7af
 YouTube「中國大陸」,#genre#
-CCTV 中國央視,https://127.0.0.1:8080/youtube/bEZYrBMYNNg.m3u8?t=1798842838&key=dc6b34b5042ce411372a4fe15ae9ae42
-鳳凰衛視,https://127.0.0.1:8080/youtube/HFib76ySpbU.m3u8?t=1798842838&key=a214b844b7baa32493a629a8c89ab69a
-鳳凰資訊,https://127.0.0.1:8080/youtube/a3WZVssKlAI.m3u8?t=1798842838&key=7fe30594c5da7c1ebad599b742b1dd23
+CCTV 中國央視,https://127.0.0.1:8080/youtube/bEZYrBMYNNg.m3u8?t=1798859245&key=241a5ec25e95d1da9996d686afb407c7
+鳳凰衛視,https://127.0.0.1:8080/youtube/HFib76ySpbU.m3u8?t=1798859245&key=cfca75fd695a1564cf3e05f4f486b01b
+鳳凰資訊,https://127.0.0.1:8080/youtube/a3WZVssKlAI.m3u8?t=1798859245&key=fb14edf10179845be409fe62769f9d51
 YouTube「宗教」,#genre#
-大愛一臺,https://127.0.0.1:8080/youtube/MIqUplvSRWA.m3u8?t=1798842838&key=a52ac7287d56c83b9a93a3f21a42fd4f
-大愛二臺,https://127.0.0.1:8080/youtube/DTNkEm6jaqQ.m3u8?t=1798842838&key=f093685bde8432a7a83a294fb1116e16
-大愛海外台,https://127.0.0.1:8080/youtube/MIqUplvSRWA.m3u8?t=1798842838&key=a52ac7287d56c83b9a93a3f21a42fd4f
-華藏衛視,https://127.0.0.1:8080/youtube/ypmrwYeLAaQ.m3u8?t=1798842838&key=331575df689ed1396fcfd7b276a1571d
-淨空老法師,https://127.0.0.1:8080/youtube/LuomVsFAFpg.m3u8?t=1798842838&key=94aa98979864df953a3941fec89edca4
-誠心電視台,https://127.0.0.1:8080/youtube/ieHSbyOeftY.m3u8?t=1798842838&key=ee1e11a2e8035a58a7e6738a15d4c597
-信大電視台,https://127.0.0.1:8080/youtube/_f94RdVE_-A.m3u8?t=1798842838&key=56d2420a1fc577e11ac97e538c7fb671
-海豚電視台,https://127.0.0.1:8080/youtube/Na0qOCrZvgw.m3u8?t=1798842838&key=46277806ff7bca4e55c6550a42c8287b
-叫您第一名,https://127.0.0.1:8080/youtube/BUIRHO31E98.m3u8?t=1798842838&key=adcb444601611e8158740a08ca1b93b8
-桐瑛虎尾電視臺,https://127.0.0.1:8080/youtube/9pdoqvnssSE.m3u8?t=1798842838&key=644b5c845829fb11afc8f9386fdf85ac
-桐瑛台南電視臺,https://127.0.0.1:8080/youtube/bJvFSrjiAQA.m3u8?t=1798842838&key=a3cc44667a8a3573b4adf910d6724cf6
+大愛一臺,https://127.0.0.1:8080/youtube/MIqUplvSRWA.m3u8?t=1798859245&key=0b74b267b3ad73484d8b97c67c73013f
+大愛二臺,https://127.0.0.1:8080/youtube/DTNkEm6jaqQ.m3u8?t=1798859245&key=2809c95ac9304ad986c47f68cdd04b49
+大愛海外台,https://127.0.0.1:8080/youtube/MIqUplvSRWA.m3u8?t=1798859245&key=0b74b267b3ad73484d8b97c67c73013f
+華藏衛視,https://127.0.0.1:8080/youtube/ypmrwYeLAaQ.m3u8?t=1798859245&key=3b5ffa1bb6c054493f41d3321425c91c
+淨空老法師,https://127.0.0.1:8080/youtube/LuomVsFAFpg.m3u8?t=1798859245&key=8534f3257d09b69b23a6986e1051c5b1
+誠心電視台,https://127.0.0.1:8080/youtube/ieHSbyOeftY.m3u8?t=1798859245&key=64cc7169f594325f0d182915a2210ce4
+信大電視台,https://127.0.0.1:8080/youtube/_f94RdVE_-A.m3u8?t=1798859245&key=fc7cf4e38c1e83c3115c4afe21c32aca
+海豚電視台,https://127.0.0.1:8080/youtube/Na0qOCrZvgw.m3u8?t=1798859245&key=0fad1a14fd79c719cb48efcf8a4db61f
+叫您第一名,https://127.0.0.1:8080/youtube/BUIRHO31E98.m3u8?t=1798859245&key=b8fb5cd1ee8a3520625ab67c174bcfce
+桐瑛虎尾電視臺,https://127.0.0.1:8080/youtube/9pdoqvnssSE.m3u8?t=1798859245&key=1253cf0705c31e013baf203a4f427f6f
+桐瑛台南電視臺,https://127.0.0.1:8080/youtube/bJvFSrjiAQA.m3u8?t=1798859245&key=8de7020db0c43ec167f3eb9a6c8c2b2a
 YouTube「購物」,#genre#
-momo購物一台,https://127.0.0.1:8080/youtube/_pZQ1Lk0xMA.m3u8?t=1798842838&key=83cc3e7600092a79a39a7f94cf52a5e0
-momo購物二台,https://127.0.0.1:8080/youtube/xbNWkUyxQGM.m3u8?t=1798842838&key=f54fc79223f2fe4f9758630084c3ab71
-東森購物CH34,https://127.0.0.1:8080/youtube/_Vlzn9qAHD4.m3u8?t=1798842838&key=f593d2a92453f9ab581c1c834fbf1b14
-東森購物CH46,https://127.0.0.1:8080/youtube/Z50JFuNgvB0.m3u8?t=1798842838&key=7c7aa98e8b906b1a157c12e8185eaa5e
-東森購物CH47,https://127.0.0.1:8080/youtube/ViJ3XiN6Q3M.m3u8?t=1798842838&key=2b2a9e45593e24c8ac743bbde4ea76cc
-東森購物CH60,https://127.0.0.1:8080/youtube/u0NYyH3ZesE.m3u8?t=1798842838&key=3081b1dd978858295470dbab291370fc
-ViVa TV 美好購物1台,https://127.0.0.1:8080/youtube/7IyxOiGMLgw.m3u8?t=1798842838&key=51b767ef034b38c8971a9c3616a12b00
-ViVa TV 美好購物2台,https://127.0.0.1:8080/youtube/lEXITHxcagI.m3u8?t=1798842838&key=f9a2a691eb0fa7de81bf9cacd873fc9f
+momo購物一台,https://127.0.0.1:8080/youtube/_pZQ1Lk0xMA.m3u8?t=1798859245&key=d37182fee21db5044b89f175c7b516fa
+momo購物二台,https://127.0.0.1:8080/youtube/xbNWkUyxQGM.m3u8?t=1798859245&key=bc126518ed75f31edd97ef68778e53b8
+東森購物CH34,https://127.0.0.1:8080/youtube/_Vlzn9qAHD4.m3u8?t=1798859245&key=98ad3b216545a57fc991aabbb2d885fa
+東森購物CH46,https://127.0.0.1:8080/youtube/Z50JFuNgvB0.m3u8?t=1798859245&key=188cdd3e0b8a0be3fa2be4b573ea05ed
+東森購物CH47,https://127.0.0.1:8080/youtube/ViJ3XiN6Q3M.m3u8?t=1798859245&key=d80463a90225a4e5b4729f3070871d2f
+東森購物CH60,https://127.0.0.1:8080/youtube/u0NYyH3ZesE.m3u8?t=1798859245&key=2ae35716cbde37e53a898da55ded998b
+ViVa TV 美好購物1台,https://127.0.0.1:8080/youtube/7IyxOiGMLgw.m3u8?t=1798859245&key=f24a536cdd0c800e243d11b92d8f2d9c
+ViVa TV 美好購物2台,https://127.0.0.1:8080/youtube/lEXITHxcagI.m3u8?t=1798859245&key=1a5c6624b6717aef60e3393a4003dd81
 YouTube「即時影像」,#genre#
-東森各地影像,https://127.0.0.1:8080/youtube/yR7h7xmFVLQ.m3u8?t=1798842838&key=8328a97fafad4aeb56eca19a75cc2911
-台東即時影像: 三仙台,https://127.0.0.1:8080/youtube/dQ7Sd6PGLdA.m3u8?t=1798842838&key=c2a1cd5a96a894b8b65e9db50a4eb3a5
-台東即時影像: 多良車站1,https://127.0.0.1:8080/youtube/UCG1aXVO8H8.m3u8?t=1798842838&key=47cd3eeefb63518af5ae15ae26b040f8
-台東即時影像: 長虹橋,https://127.0.0.1:8080/youtube/JnD8Rk3o0BM.m3u8?t=1798842838&key=53e3569b6732de6e8420cba74919352c
-台東即時影像: 加路蘭遊憩區,https://127.0.0.1:8080/youtube/AKl3F6cAY2Q.m3u8?t=1798842838&key=28f11b65da3c5e291bf11add7efdfabd
-台東即時影像: 都歷遊客中心,https://127.0.0.1:8080/youtube/JhQuR77AR7U.m3u8?t=1798842838&key=5944d88a4b1142747b022ba071166eff
-台東即時影像: 華源曙光觀景台,https://127.0.0.1:8080/youtube/TY4qQElcUrA.m3u8?t=1798842838&key=1ca491804110f6acccc910c107933cd7
-台東即時影像: 杉原灣,https://127.0.0.1:8080/youtube/VqS_Y8ZCj6M.m3u8?t=1798842838&key=85513eeb0b34bfa60033c63c0c678f4c
-台東即時影像: 石梯坪,https://127.0.0.1:8080/youtube/mXnigLvIL0Q.m3u8?t=1798842838&key=3f796b0815d8a01dbc4a5d6e47f07023
-台東即時影像: 石梯坪2,https://127.0.0.1:8080/youtube/keunRm78rj4.m3u8?t=1798842838&key=9df52705954e7201e9c4a57c336fc2e4
-台東即時影像: 金樽遊憩區,https://127.0.0.1:8080/youtube/ZdqHgQwvZOw.m3u8?t=1798842838&key=58fea3ece9468789d2d63a7e4315e90b
-台東即時影像: 金樽浪點,https://127.0.0.1:8080/youtube/q3KJt-SZc2s.m3u8?t=1798842838&key=14f70f20472adba3a3131d555af2e39e
-台東即時影像: 金崙大橋,https://127.0.0.1:8080/youtube/9QqBz3kNHis.m3u8?t=1798842838&key=1dedad89f45e5fda5101780ca3444947
-台東即時影像: 大石鼻山,https://127.0.0.1:8080/youtube/JkoXcXI04Qk.m3u8?t=1798842838&key=cd5095e79ba5ce73d963beac5b357aa3
-台東即時影像: 富山海域,https://127.0.0.1:8080/youtube/Rsq95SQ26bY.m3u8?t=1798842838&key=4dc3089f308ec41b673cb96759fd152e
-台東即時影像: 富岡漁港,https://127.0.0.1:8080/youtube/D945F_dauls.m3u8?t=1798842838&key=ccebed680f74c70dd4bd6ad0215a2c11
-台東即時影像: 鹿野高台,https://127.0.0.1:8080/youtube/rvc1klNIgQc.m3u8?t=1798842838&key=a1edc6a4e90fc8d810da1bc135fd99a4
-台東即時影像: 池上天堂路,https://127.0.0.1:8080/youtube/6kUEK3LVrro.m3u8?t=1798842838&key=54e9a8da70cca51837804ef631dd93c9
-台東即時影像: 娜路彎酒店眺望台東市區,https://127.0.0.1:8080/youtube/Yo64T79w6Vg.m3u8?t=1798842838&key=374dd2f27423fe14a6dfff8eb10137a4
-台東即時影像: 綠島帆船鼻,https://127.0.0.1:8080/youtube/pLdBc8PvZko.m3u8?t=1798842838&key=f92a9979d010a096c3472a92e13cb9cd
-台東即時影像: 綠島南寮漁港,https://127.0.0.1:8080/youtube/wTHhv7M0vCI.m3u8?t=1798842838&key=34a2da8fe69bdf1becbd989db9a1ac28
-台東即時影像: 綠島柴口浮潛區,https://127.0.0.1:8080/youtube/zQQSfAkjCJc.m3u8?t=1798842838&key=8833299676daca0af4572d9d17ed69ad
-台東即時影像: 台東航空站,https://127.0.0.1:8080/youtube/7jLL1MBcwcg.m3u8?t=1798842838&key=2eebae67d653f9ab7014a1117d90e027
-台東即時影像: 蘭嶼航空站,https://127.0.0.1:8080/youtube/kpVJY-3fDsU.m3u8?t=1798842838&key=1a6052e1aae3f9311d389e9202c676fa
-花蓮即時影像: 鯉魚潭,https://127.0.0.1:8080/youtube/29H5j3EsV3Q.m3u8?t=1798842838&key=83c2a7f35e83a7554a96908cdf9b5b51
-花蓮即時影像: 六十石山,https://127.0.0.1:8080/youtube/DliL9uMtPrI.m3u8?t=1798842838&key=e8fcc3f97dba81db54f6eca9458099a1
-花蓮即時影像: 七星潭,https://127.0.0.1:8080/youtube/j3l32VFi5M8.m3u8?t=1798842838&key=76ed04d60b8701aa8937c18662a2cc67
-花蓮即時影像: 七星潭航道下景區,https://127.0.0.1:8080/youtube/1G06HwgIVT8.m3u8?t=1798842838&key=bb400d078a57dc7e3ad794d362f9dc77
-花蓮即時影像: 七星潭賞星廣場,https://127.0.0.1:8080/youtube/hs0I0XbPIcg.m3u8?t=1798842838&key=ec6b3744b78b337c9a7b946e40205eb9
-花蓮即時影像: 赤科山,https://127.0.0.1:8080/youtube/5GTFLN9gZrc.m3u8?t=1798842838&key=4e46fed472a52372e47b72fc782b57a0
-花蓮即時影像: 忘憂亭,https://127.0.0.1:8080/youtube/Ic6hqus0tjA.m3u8?t=1798842838&key=91007be3f9ebe42670c6b9d0958be41e
-花蓮即時影像: 東大門夜市,https://127.0.0.1:8080/youtube/Co2w4l8Wmzk.m3u8?t=1798842838&key=9547623eeb7928a765585dfc29c086a3
-花蓮即時影像: 南濱守望哨,https://127.0.0.1:8080/youtube/OQnwVN5lzsk.m3u8?t=1798842838&key=7d5342229806442f6af84c98f0a8c414
-花蓮即時影像: 吉安,https://127.0.0.1:8080/youtube/JjDrTXSTJWI.m3u8?t=1798842838&key=2166631b30e84997f7e8b1e3a622b84c
-花蓮即時影像: 花蓮大橋,https://127.0.0.1:8080/youtube/BDs9UIRw4zc.m3u8?t=1798842838&key=459d92e504762eb46173fce67453fd88
+東森各地影像,https://127.0.0.1:8080/youtube/yR7h7xmFVLQ.m3u8?t=1798859245&key=f000d34f6472ca6e92d27e82064a55cc
+台東即時影像: 三仙台,https://127.0.0.1:8080/youtube/dQ7Sd6PGLdA.m3u8?t=1798859245&key=952660a609af43b25e895458621c4418
+台東即時影像: 多良車站1,https://127.0.0.1:8080/youtube/UCG1aXVO8H8.m3u8?t=1798859245&key=b8931150bfb384654b816b8cbbb16b29
+台東即時影像: 長虹橋,https://127.0.0.1:8080/youtube/JnD8Rk3o0BM.m3u8?t=1798859245&key=a01d129710b4148f966cff720955ef0f
+台東即時影像: 加路蘭遊憩區,https://127.0.0.1:8080/youtube/AKl3F6cAY2Q.m3u8?t=1798859245&key=4b3a7749ff673d35d4c086472b17bee0
+台東即時影像: 都歷遊客中心,https://127.0.0.1:8080/youtube/JhQuR77AR7U.m3u8?t=1798859245&key=9f3b48fa18b7024aaadefc08d5613992
+台東即時影像: 華源曙光觀景台,https://127.0.0.1:8080/youtube/TY4qQElcUrA.m3u8?t=1798859245&key=1c9995942c4d83e3fd21c303eb05e716
+台東即時影像: 杉原灣,https://127.0.0.1:8080/youtube/VqS_Y8ZCj6M.m3u8?t=1798859245&key=bc5f4293c591f714b2ef483200dc5239
+台東即時影像: 石梯坪,https://127.0.0.1:8080/youtube/mXnigLvIL0Q.m3u8?t=1798859245&key=2807d7ea366a64402fc192fb95e5e0db
+台東即時影像: 石梯坪2,https://127.0.0.1:8080/youtube/keunRm78rj4.m3u8?t=1798859245&key=78526b2fd407651bdcd0a41910b2b708
+台東即時影像: 金樽遊憩區,https://127.0.0.1:8080/youtube/ZdqHgQwvZOw.m3u8?t=1798859245&key=bdba3a1710549f28815a2667675c7207
+台東即時影像: 金樽浪點,https://127.0.0.1:8080/youtube/q3KJt-SZc2s.m3u8?t=1798859245&key=3265a25fe1f223f3143ccd81e6c311ef
+台東即時影像: 金崙大橋,https://127.0.0.1:8080/youtube/9QqBz3kNHis.m3u8?t=1798859245&key=24a8ce0746e6683840a09cad399892e8
+台東即時影像: 大石鼻山,https://127.0.0.1:8080/youtube/JkoXcXI04Qk.m3u8?t=1798859245&key=ded2eb154f8b94b768c611e4bf91bcdb
+台東即時影像: 富山海域,https://127.0.0.1:8080/youtube/Rsq95SQ26bY.m3u8?t=1798859245&key=ef5fd355cec2cfbedbd3d7eceb853ba7
+台東即時影像: 富岡漁港,https://127.0.0.1:8080/youtube/D945F_dauls.m3u8?t=1798859245&key=e4d11ca76201625e6d0f218100e0a294
+台東即時影像: 鹿野高台,https://127.0.0.1:8080/youtube/rvc1klNIgQc.m3u8?t=1798859245&key=91caa9363d9cd4219a9b7735779fe084
+台東即時影像: 池上天堂路,https://127.0.0.1:8080/youtube/6kUEK3LVrro.m3u8?t=1798859245&key=1d857eed48fbe2e944f4c941f807acaf
+台東即時影像: 娜路彎酒店眺望台東市區,https://127.0.0.1:8080/youtube/Yo64T79w6Vg.m3u8?t=1798859245&key=0129098488cb45cbbccf059dcaf95c9d
+台東即時影像: 綠島帆船鼻,https://127.0.0.1:8080/youtube/pLdBc8PvZko.m3u8?t=1798859245&key=ba638c32f0e6663f635976bd6d1a8fa5
+台東即時影像: 綠島南寮漁港,https://127.0.0.1:8080/youtube/wTHhv7M0vCI.m3u8?t=1798859245&key=eddc9eaa9b5e47c7fb63247cd32aa1ef
+台東即時影像: 綠島柴口浮潛區,https://127.0.0.1:8080/youtube/zQQSfAkjCJc.m3u8?t=1798859245&key=63bfde9be1c0ff0c40cbb9317a21b1b8
+台東即時影像: 台東航空站,https://127.0.0.1:8080/youtube/7jLL1MBcwcg.m3u8?t=1798859245&key=9a99cef27beb556bbc962c1e6fcd63c0
+台東即時影像: 蘭嶼航空站,https://127.0.0.1:8080/youtube/kpVJY-3fDsU.m3u8?t=1798859245&key=d8b1c809c418474c4dc00ca940b2dc24
+花蓮即時影像: 鯉魚潭,https://127.0.0.1:8080/youtube/29H5j3EsV3Q.m3u8?t=1798859245&key=eaaafda9502a4ffccb16727f46b28b16
+花蓮即時影像: 六十石山,https://127.0.0.1:8080/youtube/DliL9uMtPrI.m3u8?t=1798859245&key=76aca9e47923d0b333da504e9d0dbdf4
+花蓮即時影像: 七星潭,https://127.0.0.1:8080/youtube/j3l32VFi5M8.m3u8?t=1798859245&key=502184779a033fab8d0b0df1b7680f4d
+花蓮即時影像: 七星潭航道下景區,https://127.0.0.1:8080/youtube/1G06HwgIVT8.m3u8?t=1798859245&key=1f5c0df2f56e9068c68391ead271ddef
+花蓮即時影像: 七星潭賞星廣場,https://127.0.0.1:8080/youtube/hs0I0XbPIcg.m3u8?t=1798859245&key=53e2adccbebd3f6f8d63d16ee313455d
+花蓮即時影像: 赤科山,https://127.0.0.1:8080/youtube/5GTFLN9gZrc.m3u8?t=1798859245&key=4e13a2ca47ae5c2e5a0ca0538bea4edc
+花蓮即時影像: 忘憂亭,https://127.0.0.1:8080/youtube/Ic6hqus0tjA.m3u8?t=1798859245&key=960bd1cbe0a0e3b3f1bbeb96d26e4958
+花蓮即時影像: 東大門夜市,https://127.0.0.1:8080/youtube/Co2w4l8Wmzk.m3u8?t=1798859245&key=46742f8faac7d26d27f25b0e0492ffb0
+花蓮即時影像: 南濱守望哨,https://127.0.0.1:8080/youtube/OQnwVN5lzsk.m3u8?t=1798859245&key=f0b1e4550918a8a91f6dc371e1a5ee98
+花蓮即時影像: 吉安,https://127.0.0.1:8080/youtube/JjDrTXSTJWI.m3u8?t=1798859245&key=a8854419c808d243bd1a60af2fce976a
+花蓮即時影像: 花蓮大橋,https://127.0.0.1:8080/youtube/BDs9UIRw4zc.m3u8?t=1798859245&key=5c6b6f6df08fc3eb931615dcca43d767
 YouTube「紀錄片」,#genre#
-The Epic Story of Earth One Strange Rock S1 FULL EPISODES,https://127.0.0.1:8080/youtube/658N652S9Vg.m3u8?t=1798842838&key=298adc0c443110605c61fe243f92e689
-The Truth Behind the US Pentagon Program UFO's Investigating the Unknown S1 FULL EPISODES,https://127.0.0.1:8080/youtube/O6Qdxrf-6CM.m3u8?t=1798842838&key=6bea7a72492590448f71cea605ce8721
-Kansas 動物園,https://127.0.0.1:8080/youtube/BSUnBPvX9K4.m3u8?t=1798842838&key=c1dd03a6b8c697cfd4314811379aa22f
-熊貓頻道,https://127.0.0.1:8080/youtube/YMOYM1YZ97o.m3u8?t=1798842838&key=527d0f13cbd88a26b5777ed8c02bda93
-非洲動物探索,https://127.0.0.1:8080/youtube/DsNtwGJXTTs.m3u8?t=1798842838&key=4e1217ef0c169d3535f48927faf5c595
-海洋探索,https://127.0.0.1:8080/youtube/9kMqCUu3_YY.m3u8?t=1798842838&key=03828ebbd751ebead9440ba9462c4bd8
-自然生態探索,https://127.0.0.1:8080/youtube/g_L1Ay8P244.m3u8?t=1798842838&key=dd114ced670c0d8178a005474e059998
-NASA 美國太空總署,https://127.0.0.1:8080/youtube/21X5lGlDOfg.m3u8?t=1798842838&key=e71aaffac0629c71e2c2604aa0b47b80
+The Epic Story of Earth One Strange Rock S1 FULL EPISODES,https://127.0.0.1:8080/youtube/658N652S9Vg.m3u8?t=1798859245&key=35b45db4999f71e5f29277462b8c7069
+The Truth Behind the US Pentagon Program UFO's Investigating the Unknown S1 FULL EPISODES,https://127.0.0.1:8080/youtube/O6Qdxrf-6CM.m3u8?t=1798859245&key=83931f1a4ea46f2e88a72c2017b01f99
+Kansas 動物園,https://127.0.0.1:8080/youtube/BSUnBPvX9K4.m3u8?t=1798859245&key=7c79151a643dc72461b1050638d6cb36
+熊貓頻道,https://127.0.0.1:8080/youtube/YMOYM1YZ97o.m3u8?t=1798859245&key=67a2bf0a6352a8d7d7a6ddc88415dbad
+非洲動物探索,https://127.0.0.1:8080/youtube/DsNtwGJXTTs.m3u8?t=1798859245&key=ae9d6323e955434925e78674d4597d3a
+海洋探索,https://127.0.0.1:8080/youtube/9kMqCUu3_YY.m3u8?t=1798859245&key=49e4bd0c9ce38b9ad1268cd1e2ac1dd1
+自然生態探索,https://127.0.0.1:8080/youtube/g_L1Ay8P244.m3u8?t=1798859245&key=9bdc31208d08d182d131026f820fe647
+NASA 美國太空總署,https://127.0.0.1:8080/youtube/21X5lGlDOfg.m3u8?t=1798859245&key=95974f108c7498f148a9e17ddb5cc798
 YouTube「其他」,#genre#
-台視主頻,https://127.0.0.1:8080/youtube/uDqQo8a7Xmk.m3u8?t=1798842838&key=0fefc6044fdcb5243a8a94559414c2f7
-中天亞洲,https://127.0.0.1:8080/youtube/s2waUruqze4.m3u8?t=1798842838&key=1a170d2c1f7ccdffb64646aa3d37fecc
-新唐人亞太台,https://127.0.0.1:8080/youtube/WIhgU_mc05A.m3u8?t=1798842838&key=f28a16ba3431b93650da638276c7fc16
-緯來日本台,https://127.0.0.1:8080/youtube/_zKvIMHN2O8.m3u8?t=1798842838&key=1f5f2e6f342f8c8a7336d442b5f3e071
-地震監視,https://127.0.0.1:8080/youtube/Owke6Quk7T0.m3u8?t=1798842838&key=f4565226ea8b454f92964fae8525f08a
+台視主頻,https://127.0.0.1:8080/youtube/uDqQo8a7Xmk.m3u8?t=1798859245&key=b0c3ced67108737c0a0cb2e6fc136b63
+中天亞洲,https://127.0.0.1:8080/youtube/s2waUruqze4.m3u8?t=1798859245&key=9c17f506be2df8b340e57fc423f531ad
+新唐人亞太台,https://127.0.0.1:8080/youtube/WIhgU_mc05A.m3u8?t=1798859245&key=6567dc1a883e80a40cbc08378ea22263
+緯來日本台,https://127.0.0.1:8080/youtube/_zKvIMHN2O8.m3u8?t=1798859245&key=87d505c8ba6034453dc7624cff6dc685
+地震監視,https://127.0.0.1:8080/youtube/Owke6Quk7T0.m3u8?t=1798859245&key=470c9ac855d605a19a577e692018eb5d
 YouTube「代理」,#genre#
 三立iNEWS,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV01.m3u8
 寰宇新聞台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8
@@ -2759,13 +2759,13 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 上视外语,http://116.226.38.242:4022/udp/239.45.1.127:5140$上海电信组播
 东方影视,http://116.226.38.242:4022/udp/239.45.3.237:5140$上海电信组播
 欢笑剧场,http://116.226.38.242:4022/udp/239.45.3.196:5140$上海电信组播
-东方卫视,https://127.0.0.1:8080/kankanews/dfws.m3u8?t=1798842838&key=6ad5bc4f7543c9304b6ddac87cc5573e
-上海新闻综合,https://127.0.0.1:8080/kankanews/shxwzh.m3u8?t=1798842838&key=77d818121425e399fcc784691ad4e345
-上海外语,https://127.0.0.1:8080/kankanews/shics.m3u8?t=1798842838&key=076cdd584eb9ef319d0d9e4180617373
-上海都市,https://127.0.0.1:8080/kankanews/shds.m3u8?t=1798842838&key=3839e3ada6ac99e37fde3d8c6ceca14d
-第一财经,https://127.0.0.1:8080/kankanews/dycj.m3u8?t=1798842838&key=a6fe1e8be9c24641e7ecaa8e527ae2a6
-上海纪实人文,https://127.0.0.1:8080/kankanews/jsrw.m3u8?t=1798842838&key=3e75a9bb18a705101165eea80c15ae37
-哈哈炫动,https://127.0.0.1:8080/kankanews/hhxd.m3u8?t=1798842838&key=94cafadf0d5bc594264d63de0370ff72
+东方卫视,https://127.0.0.1:8080/kankanews/dfws.m3u8?t=1798859245&key=e1ccb4cde46f6b9e694e0e5cea78c896
+上海新闻综合,https://127.0.0.1:8080/kankanews/shxwzh.m3u8?t=1798859245&key=374e80f40c348c68c90ad2832cad977a
+上海外语,https://127.0.0.1:8080/kankanews/shics.m3u8?t=1798859245&key=ea1a328ae0a03af1087c1389dcea8b9b
+上海都市,https://127.0.0.1:8080/kankanews/shds.m3u8?t=1798859245&key=87f1c2852d5fdb0c2bc11951119f6161
+第一财经,https://127.0.0.1:8080/kankanews/dycj.m3u8?t=1798859245&key=666d714b6c7ddb83253c89614ed17e77
+上海纪实人文,https://127.0.0.1:8080/kankanews/jsrw.m3u8?t=1798859245&key=97773f370680d7d87e29335c3bdc2569
+哈哈炫动,https://127.0.0.1:8080/kankanews/hhxd.m3u8?t=1798859245&key=7c8d3a03d4213b7bdf72bfd3b9125f21
 广东,#genre#
 广州综合,http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
 广州新闻,http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
@@ -2780,29 +2780,29 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 佛山顺德,http://58.144.154.93/xmplay.fstv.com.cn/live/xingmu20211111163633BJEU.m3u8
 佛山高明,http://58.144.154.93/xmplay.fstv.com.cn/live/xingmu202111111637516YDa.m3u8
 佛山三水,http://58.144.154.93/xmplay.fstv.com.cn/live/xingmu20211111163722fIkX.m3u8
-广州综合,https://127.0.0.1:8080/gztv/zhonghe.m3u8?t=1798842838&key=e16f6942412883eb5682d22fcd9f9909
-广州新闻,https://127.0.0.1:8080/gztv/xinwen.m3u8?t=1798842838&key=27d9161091d3f0bf9ca259d0fa7b3179
-广州竞赛,https://127.0.0.1:8080/gztv/jingsai.m3u8?t=1798842838&key=5d2e9e9976174f458f804d92dce651e4
-广州影视,https://127.0.0.1:8080/gztv/yingshi.m3u8?t=1798842838&key=0aaab6ecbd3ea17760053055403e430c
-广州法治,https://127.0.0.1:8080/gztv/fazhi.m3u8?t=1798842838&key=e845b13ef98d3b643a1a2fbbd48978f4
-广州南国都市,https://127.0.0.1:8080/gztv/shenghuo.m3u8?t=1798842838&key=5a7c17c59f5d63a3bf3d949bbb325dc9
-佛山综合,https://127.0.0.1:8080/fstv/fszh.m3u8?t=1798842838&key=9e33f0869c094ca73ce8df5cca6302c5
-佛山影视,https://127.0.0.1:8080/fstv/fsys.m3u8?t=1798842838&key=021cb21f1c392b6c6e294a9a04dd97e0
-佛山公共,https://127.0.0.1:8080/fstv/fsgg.m3u8?t=1798842838&key=1cda8cf6915a53e973b2b59e377fd081
-佛山南海,https://127.0.0.1:8080/fstv/fsnh.m3u8?t=1798842838&key=ec6f25cede789973f59edb00d75be712
-佛山顺德,https://127.0.0.1:8080/fstv/fssd.m3u8?t=1798842838&key=598eb84992227345a4dc74a5468039da
-佛山高明,https://127.0.0.1:8080/fstv/fsgm.m3u8?t=1798842838&key=7b0f2bb50efa9bf12ba4787685b06ce5
-佛山三水,https://127.0.0.1:8080/fstv/fsss.m3u8?t=1798842838&key=c11357c8c254a554e56e9421d885ef5a
-深圳卫视,https://127.0.0.1:8080/sztv/szws.m3u8?t=1798842838&key=d6369b67b91d7a0220fe8c1c02654d83
-深圳娱乐,https://127.0.0.1:8080/sztv/szyl.m3u8?t=1798842838&key=8486921fc7c9d6b20e987115ad90e989
-深圳少儿,https://127.0.0.1:8080/sztv/szse.m3u8?t=1798842838&key=f6c470229dc7350e2d1b0390baeabffc
-深圳公共,https://127.0.0.1:8080/sztv/szgg.m3u8?t=1798842838&key=fdd84e4487c0d36effd2d4f026f30c3f
-深圳财经生活,https://127.0.0.1:8080/sztv/szcjsh.m3u8?t=1798842838&key=67a0d1afa60cd293d846fda1a2124576
-深圳电视剧,https://127.0.0.1:8080/sztv/szdsj.m3u8?t=1798842838&key=4688ba12c9c4f3175aca7f031a321661
-宜和购物,https://127.0.0.1:8080/sztv/yhgw.m3u8?t=1798842838&key=7da9b0715072045db8d3c6506638d165
-深圳都市,https://127.0.0.1:8080/sztv/szds.m3u8?t=1798842838&key=e63e65abb4f43a3b9ff238a8cbcce986
-深圳国际,https://127.0.0.1:8080/sztv/szgj.m3u8?t=1798842838&key=2051bdaf3a533e82a4df564992360065
-深圳移动,https://127.0.0.1:8080/sztv/szyd.m3u8?t=1798842838&key=f79b7ffa1f9a7b18966c094d89c876d9
+广州综合,https://127.0.0.1:8080/gztv/zhonghe.m3u8?t=1798859245&key=f876b7a94dbaeacf0a29204c2e270a62
+广州新闻,https://127.0.0.1:8080/gztv/xinwen.m3u8?t=1798859245&key=3676cd37e5c7aa25c304ad55632e7e2a
+广州竞赛,https://127.0.0.1:8080/gztv/jingsai.m3u8?t=1798859245&key=0a4883423a92170805d4758c2ed0092e
+广州影视,https://127.0.0.1:8080/gztv/yingshi.m3u8?t=1798859245&key=78b728319416aef3174adf82191aa34d
+广州法治,https://127.0.0.1:8080/gztv/fazhi.m3u8?t=1798859245&key=592b1aac92c2628c395b12e98a6e5438
+广州南国都市,https://127.0.0.1:8080/gztv/shenghuo.m3u8?t=1798859245&key=47c1b73bc60344171f50a3f831f555ca
+佛山综合,https://127.0.0.1:8080/fstv/fszh.m3u8?t=1798859245&key=a248d036d1da8e2adfdf60f7afc4c27d
+佛山影视,https://127.0.0.1:8080/fstv/fsys.m3u8?t=1798859245&key=86e2e41fcc8dabe92f877f7b0f598413
+佛山公共,https://127.0.0.1:8080/fstv/fsgg.m3u8?t=1798859245&key=9b1412ee4091fd5b8674cac370d68617
+佛山南海,https://127.0.0.1:8080/fstv/fsnh.m3u8?t=1798859245&key=f06af64360c4d798ef2380f5b13f5a91
+佛山顺德,https://127.0.0.1:8080/fstv/fssd.m3u8?t=1798859245&key=0e276098fe056a8b1274ef1a90b75210
+佛山高明,https://127.0.0.1:8080/fstv/fsgm.m3u8?t=1798859245&key=3774a5d218f178cf4d087b2236856a80
+佛山三水,https://127.0.0.1:8080/fstv/fsss.m3u8?t=1798859245&key=c431f9129ab96c9b69f99c7affc476a2
+深圳卫视,https://127.0.0.1:8080/sztv/szws.m3u8?t=1798859245&key=af6718f8f448f03b6e8050f0e2e8c5cd
+深圳娱乐,https://127.0.0.1:8080/sztv/szyl.m3u8?t=1798859245&key=88d27cb7a9a1a9bdc6f6dfd5729349ad
+深圳少儿,https://127.0.0.1:8080/sztv/szse.m3u8?t=1798859245&key=6a47c83eb5cd13e45902cf28d2065caf
+深圳公共,https://127.0.0.1:8080/sztv/szgg.m3u8?t=1798859245&key=032ff81c929180d87748c3f4b2eb5b36
+深圳财经生活,https://127.0.0.1:8080/sztv/szcjsh.m3u8?t=1798859245&key=d18f43fe926850599b876ee765585e3c
+深圳电视剧,https://127.0.0.1:8080/sztv/szdsj.m3u8?t=1798859245&key=608371380e007ceb07e560f9f2a37f11
+宜和购物,https://127.0.0.1:8080/sztv/yhgw.m3u8?t=1798859245&key=04e86809d306a0e7f8bff6c6a9b340d4
+深圳都市,https://127.0.0.1:8080/sztv/szds.m3u8?t=1798859245&key=1f523660233efbaa156d63dd9f687eb2
+深圳国际,https://127.0.0.1:8080/sztv/szgj.m3u8?t=1798859245&key=ae284f140e3cdf474d0c17ee67ec8ff0
+深圳移动,https://127.0.0.1:8080/sztv/szyd.m3u8?t=1798859245&key=d27aa45cdd386f03a2a9868badbedc30
 浙江,#genre#
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江钱江都市,http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
@@ -2893,16 +2893,16 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 江苏教育,http://litchi-play-encrypted-site.jstv.com/live/jsjy_live.m3u8?txSecret=53a036f85e9d6d24f49f90aa7ec57824&txTime=968075ef
 江苏国际,http://litchi-play-encrypted-site.jstv.com/live/jsgj_live.m3u8?txSecret=688ca6f6effdc028d3b47f0fa5443146&txTime=968075ef
 优漫卡通,http://litchi-play-encrypted-site.jstv.com/live/ymkt_live.m3u8?txSecret=80350cef68569ae2c1947f73a0c1203b&txTime=968075ef
-江苏卫视,https://127.0.0.1:8080/jstv/jsws.m3u8?t=1798842838&key=4a90c4980c3dace4d5eb25e8ec5bdd8a
-江苏城市,https://127.0.0.1:8080/jstv/jscs.m3u8?t=1798842838&key=4f280b465a69218a3731a69229f406f8
-江苏新闻,https://127.0.0.1:8080/jstv/jsgg.m3u8?t=1798842838&key=4771644dd83e575c6293fcda363298b8
-江苏综艺,https://127.0.0.1:8080/jstv/jszy.m3u8?t=1798842838&key=e9a286b7423003c535433a7c2399c32f
-江苏影视,https://127.0.0.1:8080/jstv/jsys.m3u8?t=1798842838&key=adc336171da773c1938a86d24132eb4a
-江苏体育,https://127.0.0.1:8080/jstv/jsty.m3u8?t=1798842838&key=1e168a0b4db63e147296418aebddb4e7
-江苏教育,https://127.0.0.1:8080/jstv/jsjy.m3u8?t=1798842838&key=bb1797a33d8f781013bb7b5f8817af7e
-江苏国际,https://127.0.0.1:8080/jstv/jsgj.m3u8?t=1798842838&key=0bacd379d20a99e6badb3815096b9e60
-好享购物,https://127.0.0.1:8080/jstv/hxgw.m3u8?t=1798842838&key=b66160f5d0257fce8914342fde35c414
-优漫卡通,https://127.0.0.1:8080/jstv/ymkt.m3u8?t=1798842838&key=abf321bd8054e3adfeb39388396e76c7
+江苏卫视,https://127.0.0.1:8080/jstv/jsws.m3u8?t=1798859245&key=47267345140c8b261df65f38e75f4322
+江苏城市,https://127.0.0.1:8080/jstv/jscs.m3u8?t=1798859245&key=f253249bd38b09d693fd2137d3c313f5
+江苏新闻,https://127.0.0.1:8080/jstv/jsgg.m3u8?t=1798859245&key=ef3989a1c574ffdd607f9e51c7bff62a
+江苏综艺,https://127.0.0.1:8080/jstv/jszy.m3u8?t=1798859245&key=d8f3c2cb7349a01be576b9251456683d
+江苏影视,https://127.0.0.1:8080/jstv/jsys.m3u8?t=1798859245&key=f6c4cacc220b9077a4d194a31fbaa134
+江苏体育,https://127.0.0.1:8080/jstv/jsty.m3u8?t=1798859245&key=6a84f41f3c069976e4085304cc0adefc
+江苏教育,https://127.0.0.1:8080/jstv/jsjy.m3u8?t=1798859245&key=124be1af64604208b081e0ba475d7fed
+江苏国际,https://127.0.0.1:8080/jstv/jsgj.m3u8?t=1798859245&key=3ef9478a9919f6f679f0738ba74a85d3
+好享购物,https://127.0.0.1:8080/jstv/hxgw.m3u8?t=1798859245&key=e5422814e9c5bc514127970b277f3e1e
+优漫卡通,https://127.0.0.1:8080/jstv/ymkt.m3u8?t=1798859245&key=b522d0de08426d427b7a63a8541260c8
 南京新闻,http://live.nbs.cn/channels/njtv/xwzh/nbs06.m3u8
 南京教科,http://live.nbs.cn/channels/njtv/jkpd/nbs06.m3u8
 南京十八,http://live.nbs.cn/channels/njtv/sbpd/500k.m3u8
@@ -2985,14 +2985,14 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 长沙政法,https://mirror.ghproxy.com/https://raw.githubusercontent.com/Meroser/mgtv/main/m3u8/hn15.m3u8
 长沙女性,https://mirror.ghproxy.com/https://raw.githubusercontent.com/Meroser/mgtv/main/m3u8/hn16.m3u8
 安徽,#genre#
-安徽卫视,https://127.0.0.1:8080/ahtv/ahws.m3u8?t=1798842838&key=80ddb4caa1a59b470906679e04edf9e5
-安徽经济生活,https://127.0.0.1:8080/ahtv/ahjjsh.m3u8?t=1798842838&key=6de97a39851fae8a2c82a6608d081144
-安徽综艺体育,https://127.0.0.1:8080/ahtv/ahzyty.m3u8?t=1798842838&key=02c9ff334131d95327f88578519c5811
-安徽影视,https://127.0.0.1:8080/ahtv/ahys.m3u8?t=1798842838&key=cb871ad19c109d61e698dec75f89cd68
-安徽公共,https://127.0.0.1:8080/ahtv/ahgg.m3u8?t=1798842838&key=95f1d80293779a112bb7282c2cebb9c7
-安徽农业科教,https://127.0.0.1:8080/ahtv/ahnykj.m3u8?t=1798842838&key=4049894d7ae3b8a09600b90c46db01eb
-安徽国际,https://127.0.0.1:8080/ahtv/ahgj.m3u8?t=1798842838&key=5114bb0e4fb5a42d1e4a14be7172fad2
-安徽移动,https://127.0.0.1:8080/ahtv/ahyd.m3u8?t=1798842838&key=17083219b415cd2868a8be84bd015053
+安徽卫视,https://127.0.0.1:8080/ahtv/ahws.m3u8?t=1798859245&key=26587baa4c309396e64007e30c28f0b1
+安徽经济生活,https://127.0.0.1:8080/ahtv/ahjjsh.m3u8?t=1798859245&key=f00f954f563ec06b4be2362c61265c0b
+安徽综艺体育,https://127.0.0.1:8080/ahtv/ahzyty.m3u8?t=1798859245&key=f6f9db8c725becd0dddd38d02930b833
+安徽影视,https://127.0.0.1:8080/ahtv/ahys.m3u8?t=1798859245&key=5c545d1fc03e8b5a18fd10518d4f990b
+安徽公共,https://127.0.0.1:8080/ahtv/ahgg.m3u8?t=1798859245&key=5e6f9186b2abe4830a5dff6b158eedce
+安徽农业科教,https://127.0.0.1:8080/ahtv/ahnykj.m3u8?t=1798859245&key=2541e5cd980564b14fbe9f4fb401d076
+安徽国际,https://127.0.0.1:8080/ahtv/ahgj.m3u8?t=1798859245&key=fb08af6e892e92957ad4ed68502305b3
+安徽移动,https://127.0.0.1:8080/ahtv/ahyd.m3u8?t=1798859245&key=afef692ecc818a93827c03fd8335956d
 安徽公共频道,http://live.ahcartv.dev.geek-zoo.cn/live/ggtv.m3u8?txSecret=642c057a63f8e7c6fcd0f236d3f24c69&txTime=6861F1F6
 安徽国际频道,http://live.ahcartv.dev.geek-zoo.cn/live/gjtv.m3u8?txSecret=e628bcb47d7741b3a60c6793b7295d84&txTime=6861F1F6
 安徽经济生活频道,http://live.ahcartv.dev.geek-zoo.cn/live/jjshtv.m3u8?txSecret=94e99c3721b25b3ac3d04be07d92fa3c&txTime=6861F1F6
@@ -3102,23 +3102,23 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 分宜TV,http://live02.jxtvcn.com.cn/live-jxtvcn/ganyun_fenyi_tv.m3u8
 井冈山1套,http://live02.jxtvcn.com.cn/live-jxtvcn/ganyun_jgs.m3u8
 河南,#genre#
-河南卫视,https://127.0.0.1:8080/hntv/hnws.m3u8?t=1798842838&key=cc75940520e5ed1c450238c3df0afa91
-河南都市,https://127.0.0.1:8080/hntv/hnds.m3u8?t=1798842838&key=4c82b0d93ac5fc806e41b4ce5ef124b5
-河南民生,https://127.0.0.1:8080/hntv/hnms.m3u8?t=1798842838&key=15ec45377a7be0d4f8b05d5a352fc472
-河南法治,https://127.0.0.1:8080/hntv/hmfz.m3u8?t=1798842838&key=a3d34f39bf4a158d8822c57ad01757c9
-河南电视剧,https://127.0.0.1:8080/hntv/hndsj.m3u8?t=1798842838&key=d5ce7b010a7e50941560371e05dee9a7
-河南新闻,https://127.0.0.1:8080/hntv/hnxw.m3u8?t=1798842838&key=140ebd443e8cc1b94f751395ff178938
-欢腾购物,https://127.0.0.1:8080/hntv/htgw.m3u8?t=1798842838&key=b303b966397bfa1ef39a2879c6e8bbc7
-河南公共,https://127.0.0.1:8080/hntv/hngg.m3u8?t=1798842838&key=a28de553228d559debb32ccb48ea7294
-河南乡村,https://127.0.0.1:8080/hntv/hnxc.m3u8?t=1798842838&key=b92f5d1b2b305ccba6cf198fde85b4c5
-河南国际,https://127.0.0.1:8080/hntv/hngj.m3u8?t=1798842838&key=1506f0c39176aa1ccebd37e572ac4c7f
-河南梨园,https://127.0.0.1:8080/hntv/hnly.m3u8?t=1798842838&key=53e8e8277408d8889a9e5ee6976980fe
-文物宝库,https://127.0.0.1:8080/hntv/wwbk.m3u8?t=1798842838&key=247ad3112a49c4c0a91eebdc1dea11e7
-武术世界,https://127.0.0.1:8080/hntv/wspd.m3u8?t=1798842838&key=6a443b019962c975c93d882620594a4a
-睛彩中原,https://127.0.0.1:8080/hntv/jczy.m3u8?t=1798842838&key=027e0050540608e566def87e4c7eb01b
-移动戏曲,https://127.0.0.1:8080/hntv/ydxj.m3u8?t=1798842838&key=8f734d50f9fe4fe6e0a7cdb6dc3f51f9
-象视界,https://127.0.0.1:8080/hntv/xsj.m3u8?t=1798842838&key=094c6d8a86e28b11399291a7f40ea3b2
-国学频道,https://127.0.0.1:8080/hntv/gxpd.m3u8?t=1798842838&key=641a94b7f924c74bfee5447467f8d811
+河南卫视,https://127.0.0.1:8080/hntv/hnws.m3u8?t=1798859245&key=6042bbe82fa14d42697dc3b71e397382
+河南都市,https://127.0.0.1:8080/hntv/hnds.m3u8?t=1798859245&key=4ebcf8dffe59fb5d80d067ced886360c
+河南民生,https://127.0.0.1:8080/hntv/hnms.m3u8?t=1798859245&key=c3e89a501fb9998cd595f8327127e028
+河南法治,https://127.0.0.1:8080/hntv/hmfz.m3u8?t=1798859245&key=bcd0d732fe3c6efeac4d05a7e49c6524
+河南电视剧,https://127.0.0.1:8080/hntv/hndsj.m3u8?t=1798859245&key=c72027414781495168ead1694360b77d
+河南新闻,https://127.0.0.1:8080/hntv/hnxw.m3u8?t=1798859245&key=454d518411b97649d6cf1de7993f1fcc
+欢腾购物,https://127.0.0.1:8080/hntv/htgw.m3u8?t=1798859245&key=8b3cfa1200d50e826f359cf86460a186
+河南公共,https://127.0.0.1:8080/hntv/hngg.m3u8?t=1798859245&key=4ab6eea2b9813c71164a17ca6344b1fd
+河南乡村,https://127.0.0.1:8080/hntv/hnxc.m3u8?t=1798859245&key=fe0fd2fc5e5615c6adf788373438b805
+河南国际,https://127.0.0.1:8080/hntv/hngj.m3u8?t=1798859245&key=142fc762b47bd56d33848472d78827e3
+河南梨园,https://127.0.0.1:8080/hntv/hnly.m3u8?t=1798859245&key=d29ba3961bd2a818a82a0d35b516b637
+文物宝库,https://127.0.0.1:8080/hntv/wwbk.m3u8?t=1798859245&key=08c3814f3b776fa1b259ad6606f8e8be
+武术世界,https://127.0.0.1:8080/hntv/wspd.m3u8?t=1798859245&key=ea317d010b38787a012f64f241728794
+睛彩中原,https://127.0.0.1:8080/hntv/jczy.m3u8?t=1798859245&key=9ad1c68fffd544d5056e76fbbfe7e9c5
+移动戏曲,https://127.0.0.1:8080/hntv/ydxj.m3u8?t=1798859245&key=b0dbaa88e8748b076825a0d8f0f093e7
+象视界,https://127.0.0.1:8080/hntv/xsj.m3u8?t=1798859245&key=cc05ba5615815bdeb3b3fdcbf97434b2
+国学频道,https://127.0.0.1:8080/hntv/gxpd.m3u8?t=1798859245&key=b4e9668f3e9025a751ba18fbe3833761
 郑州新闻综合,http://live3-new.zztv.tv/xwzh/playlist.m3u8
 郑州商都,http://live3-new.zztv.tv/sdpd/playlist.m3u8
 郑州文体旅游,http://live3-new.zztv.tv/wtly/playlist.m3u8
@@ -3133,21 +3133,21 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 河北影视,https://tv.pull.hebtv.com/zhibo/yingshijupindao.m3u8?t=1963555862&k=c1c7d65caa03f1cbd6c9585b5d840534
 河北少儿,https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1963555882&k=3b5e2390e33ef21bf9697e4d1811e261
 河北公共,https://tv.pull.hebtv.com/jishi/gonggongpindao.m3u8?t=1963555917&k=fc9fcfabd123ab877e24ee9a0ef0c862
-河北卫视,https://127.0.0.1:8080/hebtv/hbws.m3u8?t=1798842838&key=a834aa1ee28d3f1ea3564996135f0858
-河北经济,https://127.0.0.1:8080/hebtv/hbjj.m3u8?t=1798842838&key=153be16f4ac93a58bb68c7e03d247242
-河北农民,https://127.0.0.1:8080/hebtv/hbnm.m3u8?t=1798842838&key=a4a2e2787ac21d33dc54ba9d469b68b1
-河北都市,https://127.0.0.1:8080/hebtv/hbds.m3u8?t=1798842838&key=230d08cecea507d3997a127bad151b17
-河北影视,https://127.0.0.1:8080/hebtv/hbys.m3u8?t=1798842838&key=b8ee6b1d6bae778f9d8f256b27e30ec0
-少儿科教,https://127.0.0.1:8080/hebtv/hbsekj.m3u8?t=1798842838&key=725ee80a4e91edc28d46048ffd7bd4ee
-河北公共,https://127.0.0.1:8080/hebtv/hbgg.m3u8?t=1798842838&key=0ddb97ec674475c2fccff7ab289bffa9
-三佳购物,https://127.0.0.1:8080/hebtv/hbsjgw.m3u8?t=1798842838&key=2828734cf34bda3d5abad8c5a1f8a7e4
+河北卫视,https://127.0.0.1:8080/hebtv/hbws.m3u8?t=1798859245&key=b1dfb57755ed1a25bb88e8fdf10f113c
+河北经济,https://127.0.0.1:8080/hebtv/hbjj.m3u8?t=1798859245&key=b75e0d6f5be016853e30959cc93480f8
+河北农民,https://127.0.0.1:8080/hebtv/hbnm.m3u8?t=1798859245&key=103fa7ede6805024f96ec49805c8fc93
+河北都市,https://127.0.0.1:8080/hebtv/hbds.m3u8?t=1798859245&key=6370d7764eee696cf6509fa773f23acd
+河北影视,https://127.0.0.1:8080/hebtv/hbys.m3u8?t=1798859245&key=78f83150beaf9bc47e82a3d12aae014b
+少儿科教,https://127.0.0.1:8080/hebtv/hbsekj.m3u8?t=1798859245&key=f89a8fdb1c0c82f36c3fd7f6e4684912
+河北公共,https://127.0.0.1:8080/hebtv/hbgg.m3u8?t=1798859245&key=cd2d0bc364ee350f22032451c151254d
+三佳购物,https://127.0.0.1:8080/hebtv/hbsjgw.m3u8?t=1798859245&key=9b8ef083fee7e9d8698387bc9c57fc23
 云南,#genre#
-云南卫视,https://127.0.0.1:8080/yntv/ynws.m3u8?t=1798842838&key=aaecf66de15eaacacc9e6c8d1aa8fcca
-云南都市,https://127.0.0.1:8080/yntv/ynds.m3u8?t=1798842838&key=2554d21975a82117b30fb057dcc18e76
-云南娱乐,https://127.0.0.1:8080/yntv/ynyl.m3u8?t=1798842838&key=0b2dd576cd063edfda856b5dd6d1fb30
-康旅频道,https://127.0.0.1:8080/yntv/ynkl.m3u8?t=1798842838&key=545ac07aa6e792b016d13acceea4c587
-澜湄国际,https://127.0.0.1:8080/yntv/yngj.m3u8?t=1798842838&key=92e03f757dc0924a880ee45d09dbf2bf
-云南少儿,https://127.0.0.1:8080/yntv/ynse.m3u8?t=1798842838&key=d3643ad072b94c564d80c503ee5eb008
+云南卫视,https://127.0.0.1:8080/yntv/ynws.m3u8?t=1798859245&key=2cad53e1f986d6ac51a9335e7e2cce0c
+云南都市,https://127.0.0.1:8080/yntv/ynds.m3u8?t=1798859245&key=1ef7a2e8c8419e3d28f800a67f0cf451
+云南娱乐,https://127.0.0.1:8080/yntv/ynyl.m3u8?t=1798859245&key=3cd1a71d4f7cc029fecf5ab7d6bce152
+康旅频道,https://127.0.0.1:8080/yntv/ynkl.m3u8?t=1798859245&key=bc0d21bfd804a14d35f76e8eca515614
+澜湄国际,https://127.0.0.1:8080/yntv/yngj.m3u8?t=1798859245&key=530f4abe7bc99fd92bbcc8ff91e2748b
+云南少儿,https://127.0.0.1:8080/yntv/ynse.m3u8?t=1798859245&key=8c6d97829bd9ef338ad3845fe17df9fb
 贵州,#genre#
 贵州卫视,http://58.144.154.93/9bwaz8y2.gzstv.com/live/CH01_lo.m3u8
 贵州公共,http://58.144.154.93/9bwaz8y2.gzstv.com/live/CH02_lo.m3u8
@@ -3158,20 +3158,20 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 贵州经济,http://58.144.154.93/9bwaz8y2.gzstv.com/live/CH09_lo.m3u8
 贵州移动电视,http://58.144.154.93/9bwaz8y2.gzstv.com/live/CH13_lo.m3u8
 贵州家有购物,http://58.144.154.93/9bwaz8y2.gzstv.com/live/CHJY_lo.m3u8
-贵州卫视,https://127.0.0.1:8080/gzstv/gzws.m3u8?t=1798842838&key=d3c1467d52802a9899cf67696e55b0b8
-贵州公共,https://127.0.0.1:8080/gzstv/gzgg.m3u8?t=1798842838&key=7d73eaacd80dee60c98e178f29c6825d
-贵州影视,https://127.0.0.1:8080/gzstv/gzwy.m3u8?t=1798842838&key=032c79220686a0b5042538d16cc99a38
-贵州生活,https://127.0.0.1:8080/gzstv/gzsh.m3u8?t=1798842838&key=a699a3474168bb992422b1d83d530514
-贵州法制,https://127.0.0.1:8080/gzstv/gzfz.m3u8?t=1798842838&key=14ef17d0061273efd739e851e4b7614d
-贵州科教,https://127.0.0.1:8080/gzstv/gzkj.m3u8?t=1798842838&key=a22f6bb523a6c9d35b0493f46ae505ec
-贵州经济,https://127.0.0.1:8080/gzstv/gzjj.m3u8?t=1798842838&key=bdf3e20e3c0b54039598229980beec76
-贵州家有购物,https://127.0.0.1:8080/gzstv/gzjygw.m3u8?t=1798842838&key=85d36ae17228bb2b06f627b6392380ac
-贵州移动,https://127.0.0.1:8080/gzstv/gzyd.m3u8?t=1798842838&key=f254ec3674380cc5a735bfda50a44c0a
-贵州综合广播,https://127.0.0.1:8080/gzstv/fm946.m3u8?t=1798842838&key=bd9e968072c537002786723304c17f23
-贵州经济广播,https://127.0.0.1:8080/gzstv/fm989.m3u8?t=1798842838&key=f2528019887955cca1437224d8f8ae17
-贵州音乐广播,https://127.0.0.1:8080/gzstv/fm916.m3u8?t=1798842838&key=b0d8ccb4c6182b66b856d263d0680cb1
-贵州交通广播,https://127.0.0.1:8080/gzstv/fm952.m3u8?t=1798842838&key=72cd6f9d869c8757cac9b7c2567b1e6d
-贵州旅游广播,https://127.0.0.1:8080/gzstv/fm972.m3u8?t=1798842838&key=2e2b6c556c70855ca267bd7d2138b655
+贵州卫视,https://127.0.0.1:8080/gzstv/gzws.m3u8?t=1798859245&key=4214d6c4614928c78884d74ace63dd11
+贵州公共,https://127.0.0.1:8080/gzstv/gzgg.m3u8?t=1798859245&key=3c758999010c78328fb4c25268e5320a
+贵州影视,https://127.0.0.1:8080/gzstv/gzwy.m3u8?t=1798859245&key=48eb86e89c83a22d6a3addd70e7978dc
+贵州生活,https://127.0.0.1:8080/gzstv/gzsh.m3u8?t=1798859245&key=8eafa748e87108be8378205c2abcfb08
+贵州法制,https://127.0.0.1:8080/gzstv/gzfz.m3u8?t=1798859245&key=958ed25247c86dd78e2789a29bd112bd
+贵州科教,https://127.0.0.1:8080/gzstv/gzkj.m3u8?t=1798859245&key=56aa375da876b41906d16ca0d12f7ecf
+贵州经济,https://127.0.0.1:8080/gzstv/gzjj.m3u8?t=1798859245&key=6cbdfb2b056ccf3686f484f4d92b79da
+贵州家有购物,https://127.0.0.1:8080/gzstv/gzjygw.m3u8?t=1798859245&key=c272bb5bb76bd4ed49c7272903d21971
+贵州移动,https://127.0.0.1:8080/gzstv/gzyd.m3u8?t=1798859245&key=e4f75c007174d2f38e66458a4448899b
+贵州综合广播,https://127.0.0.1:8080/gzstv/fm946.m3u8?t=1798859245&key=6767ea475d092afa187d1612a03b5136
+贵州经济广播,https://127.0.0.1:8080/gzstv/fm989.m3u8?t=1798859245&key=720bc5f67576ccd88ddb791667aae962
+贵州音乐广播,https://127.0.0.1:8080/gzstv/fm916.m3u8?t=1798859245&key=d10ebd86699f104f3819d2daaf1f91ff
+贵州交通广播,https://127.0.0.1:8080/gzstv/fm952.m3u8?t=1798859245&key=e8d35c0266236438b93761fd3af5584c
+贵州旅游广播,https://127.0.0.1:8080/gzstv/fm972.m3u8?t=1798859245&key=0494ab162380c71534ffd9d33376e0ac
 山西,#genre#
 山西卫视,http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
 山西经济,http://liveflash.sxrtv.com/live/sxfinance.m3u8?sub_m3u8=true&edge_slice=true
@@ -3179,12 +3179,12 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 山西文体生活,http://liveflash.sxrtv.com/live/sxpublic.m3u8?sub_m3u8=true&edge_slice=true
 山西影视,http://liveflash.sxrtv.com/live/sxfilm.m3u8?sub_m3u8=true&edge_slice=true
 山西黄河,http://liveflash.sxrtv.com/live/huanghe.m3u8?sub_m3u8=true&edge_slice=true
-山西卫视,https://127.0.0.1:8080/sxrtv/sxws.m3u8?t=1798842838&key=b3b0a88c5b40499f5038747395ce24d3
-山西经济,https://127.0.0.1:8080/sxrtv/sxjj.m3u8?t=1798842838&key=620f4101316f2ba05e7edfca1d1553f7
-山西社会与法治,https://127.0.0.1:8080/sxrtv/sxshfz.m3u8?t=1798842838&key=e227c5f4219c61ff9d491b33da642850
-山西文体生活,https://127.0.0.1:8080/sxrtv/sxwtsh.m3u8?t=1798842838&key=5c47e20d6941aceb6d88d14761ad47b0
-山西影视,https://127.0.0.1:8080/sxrtv/sxys.m3u8?t=1798842838&key=ed77887abe3cca92c2b56990ff3e1808
-山西黄河,https://127.0.0.1:8080/sxrtv/sxhh.m3u8?t=1798842838&key=e2050090c3264164ee4fd93b3064d05e
+山西卫视,https://127.0.0.1:8080/sxrtv/sxws.m3u8?t=1798859245&key=4c28c3c50371bad71016221f9ab3566e
+山西经济,https://127.0.0.1:8080/sxrtv/sxjj.m3u8?t=1798859245&key=9922ea113125ab2833ba4c60eee4f78f
+山西社会与法治,https://127.0.0.1:8080/sxrtv/sxshfz.m3u8?t=1798859245&key=61a3925a574a1f358691f8327eb2c2bd
+山西文体生活,https://127.0.0.1:8080/sxrtv/sxwtsh.m3u8?t=1798859245&key=92f8aa0f043be5b1a03f4e52b16f5d09
+山西影视,https://127.0.0.1:8080/sxrtv/sxys.m3u8?t=1798859245&key=bfa9e7b35fb0c2fc97daa8211b7a34b0
+山西黄河,https://127.0.0.1:8080/sxrtv/sxhh.m3u8?t=1798859245&key=140a24a07186093bc6a94fdfc1c302a9
 海南,#genre#
 海南公共,http://[2409:8087:5e00:24::1e]:6060/000000001000/460000100000000057/1.m3u8
 海南少儿,http://[2409:8087:5e00:24::1e]:6060/000000001000/4600001000000000112/1.m3u8
@@ -3237,14 +3237,14 @@ BTV国际频道,http://sweetown.fun:4000/rtp/239.3.1.235:8000
 宁夏文旅,https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8
 宁夏少儿,https://hls.ningxiahuangheyun.com/live/nxse1M.m3u8
 吉林,#genre#
-吉林卫视,https://127.0.0.1:8080/jlntv/jlws.m3u8?t=1798842838&key=e9a016e71cf43fa9b5f0a0da483edc79
-吉林都市,https://127.0.0.1:8080/jlntv/jlds.m3u8?t=1798842838&key=b38df7832c487f59b5b2f69d1d9bbd95
-吉林生活,https://127.0.0.1:8080/jlntv/jlsh.m3u8?t=1798842838&key=08200c22c19223496c6fef2b5f153108
-吉林影视,https://127.0.0.1:8080/jlntv/jlys.m3u8?t=1798842838&key=b996ab6ff3deb77b28492403c0df4853
-吉林乡村,https://127.0.0.1:8080/jlntv/jlxc.m3u8?t=1798842838&key=dffe4e733e143b5ce66ebb4779edbde2
-吉林公共新闻,https://127.0.0.1:8080/jlntv/jlggxw.m3u8?t=1798842838&key=fec3ca2f3b90688426a308063029ebf0
-吉林综艺文化,https://127.0.0.1:8080/jlntv/jlzywh.m3u8?t=1798842838&key=8f972596453802e54aa4eba827be8354
-东北戏曲,https://127.0.0.1:8080/jlntv/dbxq.m3u8?t=1798842838&key=46a318a4199ab348fdb143c2223fec9f
+吉林卫视,https://127.0.0.1:8080/jlntv/jlws.m3u8?t=1798859245&key=844664ab34f13f38f5a73421c511dc09
+吉林都市,https://127.0.0.1:8080/jlntv/jlds.m3u8?t=1798859245&key=dee85fce7f381c3e0c7c6f4311723eb5
+吉林生活,https://127.0.0.1:8080/jlntv/jlsh.m3u8?t=1798859245&key=51a398d5ef227b91b4be2252574f147e
+吉林影视,https://127.0.0.1:8080/jlntv/jlys.m3u8?t=1798859245&key=5b4916ee89272f3d91ee4971ab8ac060
+吉林乡村,https://127.0.0.1:8080/jlntv/jlxc.m3u8?t=1798859245&key=aebff6ea02c99994b2b7b2d9262a4125
+吉林公共新闻,https://127.0.0.1:8080/jlntv/jlggxw.m3u8?t=1798859245&key=4a120acffb16b3df478a4057099b9231
+吉林综艺文化,https://127.0.0.1:8080/jlntv/jlzywh.m3u8?t=1798859245&key=d357936ad08f518e37a1155dfcdc4a9d
+东北戏曲,https://127.0.0.1:8080/jlntv/dbxq.m3u8?t=1798859245&key=985cf998cc9e6538ce32fc0f99ed35e2
 长春综合,http://p2bj.vzan.com/slowlive/763922717250086092/live.m3u8
 长春文旅体育,http://p2bj.vzan.com/slowlive/077592635708642635/live.m3u8
 长春市民生活,http://p2bj.vzan.com/slowlive/317775187203351257/live.m3u8
